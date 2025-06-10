@@ -1,6 +1,6 @@
-# First
+### First
 * [[Home]]
 
-# Second
+### Second
 * [[Second page]]
 * [[Third page]]
