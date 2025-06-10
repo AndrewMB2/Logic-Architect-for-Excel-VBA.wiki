@@ -1,7 +1,6 @@
 First
-
 * [[Home]]
 
 Second
->   [[Second page]]
--  [[Third page]]
+* [[Second page]]
+* [[Third page]]
