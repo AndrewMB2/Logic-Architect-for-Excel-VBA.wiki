@@ -22,6 +22,11 @@ It is written so that:
 - Fields can always be referenced either by name or number.
 - Many operations match field names automatically between different objects, allowing code to be written very simply, though additional parameters can be provided to override the default behaviour.
 
+It is available for Windows and Mac, though:
+- The database component is not available on a Mac, as ADODB is not supported.
+- The Windows version makes extensive use of the Dictionary object. This is not available on a Mac, and so a Dictionary.cls class module has been provided which can be used instead.
+- Problems have occasionally been encountered as a result of incompatibilities between VBA on the Mac and on Windows.
+
 
 
 
