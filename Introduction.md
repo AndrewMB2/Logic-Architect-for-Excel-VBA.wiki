@@ -20,7 +20,7 @@ It is written so that:
 - These implement a common interface (called Xdata), so many of the frequently used methods are identical between all three and it is possible to write code to manipulate a Xdata object without needing to know what type it is.
 - The logic for data on worksheets is identical whether it is stored in tables or not.
 - Fields can always be referenced either by name or number.
-- Many operations match field names automatically between different objects, allowing code to be written very simply, though additional parameters ccan be provided to override the default behaviour.
+- Many operations match field names automatically between different objects, allowing code to be written very simply, though additional parameters can be provided to override the default behaviour.
 
 
 
