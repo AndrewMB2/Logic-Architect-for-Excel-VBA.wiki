@@ -1,4 +1,4 @@
-### Introduction [[Introduction]]
+### [[Introduction]]
 * [[Home]]  
 ### Second
 * [[Second page]]
