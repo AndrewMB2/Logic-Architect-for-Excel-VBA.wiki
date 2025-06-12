@@ -9,7 +9,9 @@ Although Get and Transform is frequently used to manipulate data, Logic Architec
 - Methods can be called individually so can be placed where required in VBA code. With Get and Transform, a query needs to be run in its entirety within VBA.
 - In addition to high level procedures (such as left join, unpivot, etc.) access is also provided to individual records and fields.
 - All calculation is done with Excel formulae.
+- It provides an easy way to use SQL on data in the same workbook.
 - It is frequently faster.
+- It runs on all versions of Excel from 2007 onwards.
 
 Logic Architect is written as a set of class modules:
 - TableData manipulates data on a worksheet.
