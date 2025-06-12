@@ -1,4 +1,5 @@
 # Installation
+Requires any version of Excel from 2007 onwards.
 ## Windows
 - Download the following class modules: TableData.cls, RsetData.cls, ArrData.cls, XData.cls, XShared.cls.
 - Import the required class modules in VBA:
