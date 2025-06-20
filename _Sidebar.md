@@ -1,4 +1,4 @@
 ### [[01 Introduction]]
 ### [[02 Installation]]
-## How To
-### [[Getting started]]
+## 03 How To
+### [[03.01 Getting started]]
