@@ -1,1 +1,1 @@
-Home page
+This Wiki contains the documentation for the system. Use the side bar to navigate.
