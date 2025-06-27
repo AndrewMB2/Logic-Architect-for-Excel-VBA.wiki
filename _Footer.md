@@ -1,6 +1,5 @@
 All data in Xdata objects is stored in fields and records. It is always possible to reference a field either by name of by number (1-based). There are a number of procedures available to manage the field set. All Xdata objects support:
 
-
 |Name|Function|
 |---|---|
 |GetType|Returns the datatype of the field as a VbVarType constant (TableData always returns -1 as data is not typed in Excel sheets).|
