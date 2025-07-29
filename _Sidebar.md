@@ -6,3 +6,4 @@
 ### [[03.03 Transferring Data]]
 ### [[03.04 Handling Fields]]
 ### [[03.05 Handling Records]]
+### [[03.06 Manipulating Data on Worksheets]]
