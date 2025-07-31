@@ -9,7 +9,9 @@ Requires any version of Excel from 2007 onwards.
   - If you have imported TableData, #Const TableMode should be True, otherwise False.
   - If you have imported RsetData, #Const RsetMode should be True, otherwise False.
   - If you have imported ArrData, #Const ArrMode should be True, otherwise False.
+  - If you intend to use regular expressions, #Const RegexMode should be True, otherwise False.
 - Set a reference to Microsoft Scripting Runtime.
+- If you intend to use regular expressions, set a reference to Microsoft VBScript Regular Expressions 5.5
 - Start using the system.
 ## Mac
 - Download the following class modules: TableData.cls, ArrData.cls, XData.cls, XShared.cls, Dictionary.cls (RsetData is not available on a Mac as ADODB is not supported).
