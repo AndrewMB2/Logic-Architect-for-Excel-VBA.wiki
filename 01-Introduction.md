@@ -6,6 +6,7 @@ Logic Architect for Excel/VBA is a toolset for manipulating tabular data efficie
 - Virtual tables, which store data within VBA.
 
 Although Get and Transform is frequently used to manipulate data, Logic Architect offers a number of benefits in a VBA environment:
+
 - It provides a full object model for use in VBA where parameters are easy to change. The only way to do this with Get and Transform in VBA is by editing the M code.
 - Methods can be called individually so can be placed where required in VBA code. With Get and Transform, a query needs to be run in its entirety within VBA.
 - In addition to high level procedures (such as left join, unpivot, etc.) access is also provided to individual records and fields.
@@ -16,11 +17,13 @@ Although Get and Transform is frequently used to manipulate data, Logic Architec
 - It runs on all versions of Excel from 2007 onwards.
 
 Logic Architect is written as a set of class modules:
+
 - TableData manipulates data on a worksheet.
 - RsetData manipulates data in a database using ADODB.
 - ArrData manipulates data in virtual tables.
 
 It is written so that:
+
 - These implement a common interface (called Xdata), so many of the frequently used methods are identical between all three and it is possible to write code to manipulate a Xdata object without needing to know what type it is.
 - The logic for data on worksheets is identical whether it is stored in tables or not.
 - Fields can always be referenced either by name or number.
@@ -28,6 +31,7 @@ It is written so that:
 - Where procedures take a list of parameters (for example, a list of fields) this can either be written as a ParamArray list at the end of the procedure call or as a single parameter containing an array of values. A single parameter is just specified individually. Where there are no parameters, they can simply be omitted, or the values Empty, Null or an empty array Array() can be used. It is also possible to specify a single element array containing an array.
 
 It is available for Windows and Mac, though:
+
 - The database component is not available on a Mac, as ADODB is not supported.
 - The Windows version makes extensive use of the Dictionary object. This is not available on a Mac, and so a Dictionary.cls class module has been provided which can be used instead.
 - Problems have occasionally been encountered as a result of incompatibilities between VBA on the Mac and on Windows. All known problems have been fixed.
