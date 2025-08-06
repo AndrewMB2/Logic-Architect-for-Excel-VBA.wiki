@@ -1,5 +1,6 @@
 # Introduction
 Logic Architect for Excel/VBA is a toolset for manipulating tabular data efficiently in Excel VBA which greatly simplifies project development. It can be used with:
+
 - Data on worksheets, whether organised as a table or not.
 - Databases.
 - Virtual tables, which store data within VBA.
