@@ -1,5 +1,4 @@
 # Installation
-
 Requires any version of Excel from 2007 onwards.
 
 ## Windows
@@ -17,7 +16,6 @@ Requires any version of Excel from 2007 onwards.
 - Start using the system.
 
 ## Mac
-
 - Download the following class modules: TableData.cls, ArrData.cls, XData.cls, XShared.cls, Dictionary.cls (RsetData is not available on a Mac as ADODB is not supported).
 - Import the required class modules in VBA:
   - Always import XData, XShared and Dictionary.
