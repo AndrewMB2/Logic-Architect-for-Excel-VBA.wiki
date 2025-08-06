@@ -22,3 +22,4 @@ Requires any version of Excel from 2007 onwards.
   - If you have imported TableData, #Const TableMode should be True, otherwise False.
   - If you have imported ArrData, #Const ArrMode should be True, otherwise False.
 - Start using the system.
+
