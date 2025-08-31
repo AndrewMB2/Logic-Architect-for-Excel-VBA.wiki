@@ -11,6 +11,7 @@ Although Get and Transform is frequently used to manipulate data, Logic Architec
 - Methods can be called individually so can be placed where required in VBA code. With Get and Transform, a query needs to be run in its entirety within VBA.
 - In addition to high level procedures (such as left join, unpivot, etc.) access is also provided to individual records and fields.
 - Calculation is done with Excel formulae. Regular Expressions are supported for data extraction.
+- User defined functions in VBA are supported.
 - It provides an easy way to use SQL on data in the same workbook, or to maintain workbook data in an Access database.
 - It is straightforward to create reports and ensure that formulae are protected and formatting is applied.
 - It is frequently faster.
