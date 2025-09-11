@@ -9,3 +9,5 @@
 ### [[03.06 Manipulating Data on Worksheets]]
 ### [[03.07 Transforming Data]]
 ### [[03.08 Handling Databases]]
+## 04 Property and Method Reference
+### [[04 HasError]
