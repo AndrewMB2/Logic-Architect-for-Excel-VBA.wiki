@@ -3,6 +3,7 @@
 Sets or returns the error status.
 
 Applies to
+
 |TableData|ArrData|Rsetdata|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
