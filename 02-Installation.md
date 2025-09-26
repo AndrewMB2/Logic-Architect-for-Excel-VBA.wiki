@@ -12,10 +12,8 @@ Requires any version of Excel from 2007 onwards.
   - If you have imported RsetData, #Const RsetMode should be True, otherwise False.
   - If you have imported ArrData, #Const ArrMode should be True, otherwise False.
   - If you want to create your own user defined functions, #Const UserFunctionMode should be True, otherwise False.
-  - If you intend to use regular expressions, #Const RegexMode should be True, otherwise False.
 - Set a reference to Microsoft Scripting Runtime.
 - If you want to create your own user defined functions, create a new class module called XUserFunctions to contain them.
-- If you intend to use regular expressions, set a reference to Microsoft VBScript Regular Expressions 5.5
 - Start using the system.
 
 ## Mac
