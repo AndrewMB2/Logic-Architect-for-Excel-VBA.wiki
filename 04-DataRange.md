@@ -1,4 +1,4 @@
-## DataRange property
+# DataRange property
 
 Returns the data range.
 
