@@ -8,4 +8,4 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
-Returns a string which identifies he type of a Xdata object. Return values are one of TableData, ArrData and RsetData.
+Returns a string which identifies the type of a Xdata object. Return values are one of TableData, ArrData and RsetData.
