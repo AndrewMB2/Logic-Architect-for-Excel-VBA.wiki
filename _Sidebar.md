@@ -14,4 +14,5 @@
 ### [[04 DataRowCount]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
+### [[04 ObjType]]
 ### [[04 SheetName]]
