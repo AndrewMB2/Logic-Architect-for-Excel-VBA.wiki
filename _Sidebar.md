@@ -13,7 +13,7 @@
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
 ### [[04 GetType]]
-### [[04 HasError property]]
+### [[04 HasError]]
 ### [[04 HdrRange]]
 ### [[04 ObjType]]
 ### [[04 SheetName]]
