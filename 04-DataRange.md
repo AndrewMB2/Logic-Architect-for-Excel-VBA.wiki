@@ -8,4 +8,4 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
-DataRange returns the data range (excluding headers) as a range object. It is updated automatically with any changes. It should not be changed directly by the user.
+DataRange returns the data range (excluding headers) as a range object. It is maintained automatically with any changes. It should not be altered by the user.
