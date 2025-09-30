@@ -9,3 +9,4 @@ Applies to
 |&check;|||||
 
 HdrRange returns the header range as a range object. It is maintained automatically with any changes. It should not be altered by the user.
+
