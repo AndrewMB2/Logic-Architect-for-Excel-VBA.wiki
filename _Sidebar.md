@@ -12,6 +12,7 @@
 ## 04 Property and Method Reference
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
+### [[04 GetType]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
 ### [[04 ObjType]]
