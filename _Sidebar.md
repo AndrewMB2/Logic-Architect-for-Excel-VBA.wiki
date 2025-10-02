@@ -10,6 +10,7 @@
 ### [[03.07 Transforming Data]]
 ### [[03.08 Handling Databases]]
 ## 04 Property and Method Reference
+### [[04 Create]]
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
 ### [[04 GetType]]
