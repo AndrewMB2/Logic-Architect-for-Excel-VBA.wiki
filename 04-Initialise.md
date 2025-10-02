@@ -12,4 +12,5 @@ Parameters
 
 |Name|Description|
 |---|---|
-|Field|Name or number of the required field|
+|TableRange|A Range object defining the range to be used, the header row, or the first cell of the header row (depending on the ExtendAcross or ExtendDown parameters, see below).|
+|AllowNull
