@@ -1,6 +1,6 @@
 # Create method.
 
-Creates a TableData, ArrData or RsetData object. 
+Creates a TableData, ArrData or RsetData object. Returns True if successful, otherwise False.
 
 Applies to
 
@@ -8,8 +8,14 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|||
 
+## TableData
+
 Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|Index|Variant|Name or number of the required field|
+|TableStart|Range|The first cell where the header row will be placed|
+|Headers|Value, Array or ParamArray|List of field/column names.|
+
+Creates a new TableData object and places a header row on the worksheet, starting at TableStart. If a table is required, then an empty table with one column should be placed on the worksheet first with it's header at TableStart.
+
