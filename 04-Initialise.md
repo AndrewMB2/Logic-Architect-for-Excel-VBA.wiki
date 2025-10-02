@@ -23,3 +23,4 @@ Most commonly a TableData object will represent an existing data array or table 
 In tables, totals rows are recognised and protected and do not form part of the data.
 
 If a table or there is at least one row of data, formulas are remembered by Initialise and can be restored with the FormulaFill method. Numberformats are remembered (from the row below the header row) and can be restored with the NumFormatFill method.
+
