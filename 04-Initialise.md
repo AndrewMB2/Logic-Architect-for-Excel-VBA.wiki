@@ -1,6 +1,6 @@
 # Initialise method
 
-Initialises a TableData object. Returns True if no errors, otherwise False.
+Initialises a TableData object. Returns True if successful, otherwise False.
 
 Applies to
 
