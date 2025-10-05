@@ -14,10 +14,11 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|TableStart|Range|The first cell where the header row will be placed.|
-|Headers|Value, Array or ParamArray|List of field/column names.|
+|Xd|Xdata|The Xdata object from which the TableData object will be created.|
+|TableStart|Range (optional)|The start position on the worksheet where the header row will be placed.|
+|VariableWidth|Boolean (optional)|Indicates that the number of fields may vary from one call to the next.|
 
-Creates a new TableData object and places a header row on the worksheet, starting at TableStart. If a table is required, then an empty table with one column should be placed on the worksheet first with it's header at TableStart.
+Creates a TableData object from an ArrData or RsetData object, and populates it with the data. If the TableData object has not already been initialised, TableStart must be supplied and the headers and data will be placed on the worksheet.
 
 ## ArrData
 
