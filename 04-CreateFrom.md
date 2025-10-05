@@ -8,6 +8,12 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|||
 
+|Source||TableData|ArrData|Rsetdata|
+|:---:|:---:|:---:|:---:|
+|TableData||&check;|&check;|
+|ArrData|&check;|&check;|&check;|
+|RsetData|&check;|&check;||
+
 ## TableData
 
 Parameters
