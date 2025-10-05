@@ -41,5 +41,3 @@ Parameters
 
 Creates a recordset not associated with a database. There must be the same number of data types as headers. Fields use the closest adDataType data type, text fields use adVarWChar which is limited to 255 characters.
 
-
-
