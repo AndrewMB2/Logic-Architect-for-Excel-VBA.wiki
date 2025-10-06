@@ -17,6 +17,7 @@
 ### [[04 CreateFrom]]
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
+### [[04 FormatFill]]
 ### [[04 FormulaFill]]
 ### [[04 GetType]]
 ### [[04 HasError]]
