@@ -1,0 +1,1 @@
+Fills vertical borders from those in the header row.
