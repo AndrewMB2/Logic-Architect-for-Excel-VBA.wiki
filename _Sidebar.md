@@ -26,6 +26,7 @@
 ### [[04 HasError]]
 ### [[04 HdrRange]]
 ### [[04 Initialise]]
+### [[04 Lookup]]
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
 ### [[04 RemoveIndex]]
