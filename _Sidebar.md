@@ -27,4 +27,5 @@
 ### [[04 Initialise]]
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
+### [[04 RemoveIndex]]
 ### [[04 SheetName]]
