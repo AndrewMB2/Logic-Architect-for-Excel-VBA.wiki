@@ -12,4 +12,4 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|Fields|Variant|Field/column for which the formula is to be returned or set.|
+|Fields|Value, Array or ParamArray|List of fields to be indexed.|
