@@ -19,6 +19,7 @@
 ### [[04 DataRowCount]]
 ### [[04 FormatFill]]
 ### [[04 FormulaFill]]
+### [[04 GetFormula]]
 ### [[04 GetType]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
