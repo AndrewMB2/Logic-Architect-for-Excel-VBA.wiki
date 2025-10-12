@@ -21,7 +21,7 @@
 ### [[04 FormatFill]]
 ### [[04 FormulaFill]]
 ### [[04 GetFormula]]
-### [[GetIndex]]
+### [[04 GetIndex]]
 ### [[04 GetType]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
