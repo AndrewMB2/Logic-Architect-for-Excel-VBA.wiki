@@ -1,4 +1,4 @@
-# GetHeader method.
+# GetHeader property
 
 Returns or sets the field name associated with the Index parameter.
 
