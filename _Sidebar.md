@@ -21,6 +21,7 @@
 ### [[04 DataRowCount]]
 ### [[04 FormatFill]]
 ### [[04 FormulaFill]]
+### [[04 GetColHeader]]
 ### [[04 GetFormula]]
 ### [[04 GetHeader]]
 ### [[04 GetHeaders]]
