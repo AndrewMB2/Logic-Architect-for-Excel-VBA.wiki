@@ -1,4 +1,4 @@
-# NumFormatFill method.
+# NumFormatFill method
 
 Fills number formats with those saved during Initialise. Returns True if successful, otherwise False.
 
