@@ -26,6 +26,7 @@
 ### [[04 GetHeaders]]
 ### [[04 GetIndex]]
 ### [[04 GetType]]
+### [[04 GetTypes]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
 ### [[04 Initialise]]
