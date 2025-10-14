@@ -1,4 +1,4 @@
-### InsertColumn method.
+# InsertColumn method
 
 Inserts a column. Returns True if successful, otherwise False.
 
