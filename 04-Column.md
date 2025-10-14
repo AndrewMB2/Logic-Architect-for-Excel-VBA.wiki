@@ -1,4 +1,4 @@
-# Column property.
+# Column property
 
 Returns the field/column number associated with the Field parameter.
 
