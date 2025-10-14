@@ -1,4 +1,4 @@
-### AddColumn method.
+### AddColumn method
 
 Adds a column at the end. Returns True if successful, otherwise False.
 
