@@ -1,4 +1,4 @@
-# FormulaFill method.
+# FormulaFill method
 
 Fills formulae with those saved during Initialise. Returns True if successful, otherwise False.
 
