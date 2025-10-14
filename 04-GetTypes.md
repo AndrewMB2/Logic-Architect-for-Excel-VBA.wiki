@@ -1,4 +1,4 @@
-# GetTypes method.
+# GetTypes method
 
 Returns the set of field data types.
 
