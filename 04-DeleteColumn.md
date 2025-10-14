@@ -1,4 +1,4 @@
-### DeleteColumn method.
+# DeleteColumn method
 
 Deletes a column. Returns True if successful, otherwise False.
 
