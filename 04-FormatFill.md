@@ -1,4 +1,4 @@
-# FormatFill method.
+# FormatFill method
 
 Fills formats and/or validation from those in the first row of data or Source if provided. Returns True if successful, otherwise False.
 
