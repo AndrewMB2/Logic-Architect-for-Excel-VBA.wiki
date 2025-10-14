@@ -1,4 +1,4 @@
-# CreateFrom method.
+# CreateFrom method
 
 Creates a TableData, ArrData or RsetData object from another Xdata object. Returns True if successful, otherwise False.
 
