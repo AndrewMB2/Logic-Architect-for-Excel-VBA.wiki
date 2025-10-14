@@ -1,4 +1,4 @@
-# Create method.
+# Create method
 
 Creates a TableData, ArrData or RsetData object. Returns True if successful, otherwise False.
 
