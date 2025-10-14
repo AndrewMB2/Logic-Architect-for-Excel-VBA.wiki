@@ -1,4 +1,4 @@
-# Lookup method.
+# Lookup method
 
 Looks up a set of keys in an index.
 
