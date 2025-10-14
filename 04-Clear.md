@@ -1,4 +1,4 @@
-# Clear method.
+# Clear method
 
 Clears a TableData object. Returns True if successful, otherwise False.
 
