@@ -23,6 +23,7 @@
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
 ### [[04 DeleteColumn]]
+### [[04 Exists]]
 ### [[04 FormatFill]]
 ### [[04 FormulaFill]]
 ### [[04 GetColHeader]]
