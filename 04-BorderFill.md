@@ -1,4 +1,4 @@
-# BorderFill method.
+# BorderFill method
 
 Fills vertical borders from those in the header row. Returns True if successful, otherwise False.
 
