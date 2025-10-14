@@ -1,4 +1,4 @@
-# GetFormula property.
+# GetFormula property
 
 Returns or sets the formula associated with a column.
 
