@@ -1,6 +1,6 @@
 # Exists property
 
-Returns True if the field/column exists, otherwise false.
+Returns True if the field/column exists, otherwise False.
 
 Applies to
 
@@ -13,3 +13,4 @@ Parameters
 |Name|Type|Description|
 |---|---|---|
 |Field|Variant|Field name or field number.|
+
