@@ -1,6 +1,6 @@
 # AddRow method
 
-Adds a row at the end. Returns the number of the last row, or -1 if an error.
+Adds a row or rows at the end. Returns the number of the last row, or -1 if an error.
 
 Applies to
 
