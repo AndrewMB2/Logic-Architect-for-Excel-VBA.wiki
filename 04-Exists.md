@@ -1,0 +1,15 @@
+# Exists property
+
+Returns True if the field/column exists, otherwise false.
+
+Applies to
+
+|TableData|ArrData|Rsetdata|Xdata|XShared|
+|:---:|:---:|:---:|:---:|:---:|
+|&check;|&check;|&check;|&check;||
+
+Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|Field|Variant|Field name or field number.|
