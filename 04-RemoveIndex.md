@@ -1,4 +1,4 @@
-# RemoveIndex method.
+# RemoveIndex method
 
 Removes an index created by CreateIndex.
 
