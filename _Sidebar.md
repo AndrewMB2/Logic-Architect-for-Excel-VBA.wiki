@@ -10,6 +10,7 @@
 ### [[03.07 Transforming Data]]
 ### [[03.08 Handling Databases]]
 ## 04 Property and Method Reference
+### [[04 AddColumn]]
 ### [[04 BorderFill]]
 ### [[04 CheckHeaders]]
 ### [[04 Clear]]
