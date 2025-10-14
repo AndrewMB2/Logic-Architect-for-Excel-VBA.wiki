@@ -1,4 +1,4 @@
-# Columns property.
+# Columns property
 
 Returns the number of fields/columns.
 
