@@ -1,4 +1,4 @@
-# GetColHeader property.
+# GetColHeader property
 
 Returns the column header of a field as a range.
 
