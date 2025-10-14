@@ -1,4 +1,4 @@
-# GetHeaders method.
+# GetHeaders method
 
 Returns or sets the set of field names.
 
