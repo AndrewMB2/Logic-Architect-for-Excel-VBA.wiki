@@ -1,4 +1,4 @@
-# CreateIndex method.
+# CreateIndex method
 
 Creates an index.
 
