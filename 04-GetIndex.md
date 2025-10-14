@@ -1,4 +1,4 @@
-# GetIndex method.
+# GetIndex property
 
 Returns an index created by CreateIndex.
 
