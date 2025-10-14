@@ -14,6 +14,7 @@
 ### [[04 BorderFill]]
 ### [[04 CheckHeaders]]
 ### [[04 Clear]]
+### [[04 Column]]
 ### [[04 CopyFrom]]
 ### [[04 Create]]
 ### [[04 CreateFrom]]
