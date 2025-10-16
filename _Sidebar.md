@@ -24,6 +24,7 @@
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
 ### [[04 DeleteColumn]]
+### [[04 DeleteRows]]
 ### [[04 DropRow]]
 ### [[04 Exists]]
 ### [[04 FormatFill]]
