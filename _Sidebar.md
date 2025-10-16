@@ -40,6 +40,7 @@
 ### [[04 HdrRange]]
 ### [[04 Initialise]]
 ### [[04 InsertColumn]]
+### [[04 InsertRows]]
 ### [[04 Lookup]]
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
