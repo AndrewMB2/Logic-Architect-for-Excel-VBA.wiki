@@ -29,6 +29,7 @@
 ### [[04 Exists]]
 ### [[04 FormatFill]]
 ### [[04 FormulaFill]]
+### [[04 GetCell]]
 ### [[04 GetColHeader]]
 ### [[04 GetColumn]]
 ### [[04 GetFormula]]
