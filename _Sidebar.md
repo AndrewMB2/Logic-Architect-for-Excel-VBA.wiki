@@ -49,3 +49,4 @@
 ### [[04 ObjType]]
 ### [[04 RemoveIndex]]
 ### [[04 SheetName]]
+### [[04 Value]]
