@@ -14,3 +14,5 @@ Parameters
 |---|---|---|
 |Field|Variant|Field/column for which the column header is to be returned.|
 
+This can be used to change the displayed value in the header, without changing the field name.
+
