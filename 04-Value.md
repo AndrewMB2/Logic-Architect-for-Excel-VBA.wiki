@@ -26,4 +26,3 @@ Value is the default property of Tabledata, so a cell value can be returned by w
 
     ReturnedValue = Td1(Field,Row)
 
-
