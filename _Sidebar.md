@@ -16,6 +16,7 @@
 ### [[04 Buffer]]
 ### [[04 CheckHeaders]]
 ### [[04 Clear]]
+### [[04 ClearBuf]]
 ### [[04 Column]]
 ### [[04 Columns]]
 ### [[04 CopyBuf]]
