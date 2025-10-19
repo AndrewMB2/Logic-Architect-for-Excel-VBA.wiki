@@ -1,0 +1,1 @@
+Also can be used to initialise record adding if records had previously been read.
