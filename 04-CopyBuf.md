@@ -1,1 +1,20 @@
-When setting values, if setting a single cell and the source value is of type VbString, and the first character is = or ' or the value is a number or a date, a ' character is placed in front of the value. This ensures that the result is text and the value returned will be the same as the value set.
+# CopyBuf method
+
+Copies the buffer from another TableData object. Returns True if successful, otherwise False.
+
+Applies to
+
+|TableData|ArrData|Rsetdata|Xdata|XShared|
+|:---:|:---:|:---:|:---:|:---:|
+|&check;|||||
+
+Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|Td|TableData object|The TableData object from which the buffer is to be copied.|
+
+This can be used to transfer data from one TableData object to another. All the fields in the TableData object being copied must be present in the destination TableData object.
+
+Buffer procedures return or change values in a single row, reading or saving one row at a time. They are for use when rows are to be accessed randomly, and will be more efficient than processing each cell individually with Value, but if rows are to be read or written sequentially then the record level procesures (RecValue etc.) will be most efficient.
+
