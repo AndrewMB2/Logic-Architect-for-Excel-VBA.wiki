@@ -1,6 +1,6 @@
 # WriteBuf method
 
-Reads the requested row into the buffer. Returns True if successful, otherwise False.
+Writes the requested row from the buffer. Returns True if successful, otherwise False.
 
 Applies to
 
