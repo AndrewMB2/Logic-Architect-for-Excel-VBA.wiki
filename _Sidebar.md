@@ -52,6 +52,7 @@
 ### [[04 ObjType]]
 ### [[04 ReadBuf]]
 ### [[04 RecEOF]]
+### [[04 RecNext]]
 ### [[04 RecStart]]
 ### [[04 RemoveIndex]]
 ### [[04 SheetName]]
