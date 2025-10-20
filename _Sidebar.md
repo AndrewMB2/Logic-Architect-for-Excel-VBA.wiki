@@ -51,6 +51,7 @@
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
 ### [[04 ReadBuf]]
+### [[04 RecAdd]]
 ### [[04 RecEOF]]
 ### [[04 RecNext]]
 ### [[04 RecPos]]
