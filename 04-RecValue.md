@@ -1,6 +1,22 @@
+# RecValue property
+
+Returns or sets an individual value in a record.
+
+Applies to
+
+|TableData|ArrData|Rsetdata|Xdata|XShared|
+|:---:|:---:|:---:|:---:|:---:|
+|&check;|&check;|&check;|&check;||
 
 Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|Field|Variant|Field name or field number.|
+|Field|Variant|Name or number of the field where the value is to be set or returned.|
+
+RecValue is the default property of an Arrdata or RsetData object, so for example it is possible to return a value by writing:
+
+    FieldValue = Ad1(FieldName)
+
+Record level procedures are used to process records individually in all Xdata objects. In the case of TableData, these record level procedures are buffered (100 worksheet rows at a time) which makes for very efficient sequential processing. However for random processing of datasets larger than 100 rows, this will be inefficient and it is better to use the Buffer, Value or Text properties.
+
