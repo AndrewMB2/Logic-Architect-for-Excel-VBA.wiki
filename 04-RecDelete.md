@@ -8,9 +8,9 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 ||&check;|&check;|&check;||
 
-The Record pointer (RecPos) or current record should not be referenced after a RecDelete operation.
+The Record pointer (RecPos) or current record should not be referenced after a RecDelete operation. However in ArrData or RsetData RecNext can be used to pint to the record after where the deleted record would have been.
 
-RecDelete is not implemented directly in TableData, but can be accessed through Xdata for compatibility. It ends record processing (RecClose) and then deletes the row. 
+RecDelete is not implemented directly in TableData as deleting records is not compatible with the buffered processing used by the record procedures. It can be accessed through Xdata for compatibility (which ends record processing using RecClose and then deletes the row). However in order to delete rows, rather than use record level procedures, DeleteRows should be used directly.
 
 Deleting a large number of records with RecDelete in ArrData or TableData (through Xdata) objects will generally not be the most efficient approach. In ArrData, Filter will generally be the most efficient. In TableData, the data can be transferred to an ArrData object, filtered and transferred back.
 
