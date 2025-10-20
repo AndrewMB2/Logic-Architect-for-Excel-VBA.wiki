@@ -14,6 +14,8 @@ Parameters
 |---|---|---|
 |Field|Variant|Name or number of the field where the value is to be set or returned.|
 
+When setting values in a TableData object, if the source value is of type VbString, and the first character is = or ' or the value is a number or a date, a ' character is placed in front of the value. This ensures that the result is text and the value returned will be the same as the value set.
+
 RecValue is the default property of an Arrdata or RsetData object, so for example it is possible to return a value by writing:
 
     FieldValue = Ad1(FieldName)
