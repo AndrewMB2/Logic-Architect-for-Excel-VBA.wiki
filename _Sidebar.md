@@ -52,6 +52,7 @@
 ### [[04 ObjType]]
 ### [[04 ReadBuf]]
 ### [[04 RecAdd]]
+### [[04 RecClose]]
 ### [[04 RecDelete]]
 ### [[04 RecEOF]]
 ### [[04 RecNext]]
