@@ -6,7 +6,7 @@ Applies to
 
 |TableData|ArrData|Rsetdata|Xdata|XShared|
 ||:---:|:---:|:---:|:---:|
-|&check;|&check;|&check;|&check;||
+||&check;|&check;|&check;|&check;||
 
 The Record pointer (RecPos) or current record should not be referenced after a RecDelete operation.
 
