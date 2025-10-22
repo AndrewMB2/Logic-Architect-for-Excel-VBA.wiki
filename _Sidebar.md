@@ -21,6 +21,7 @@
 ### [[04 Columns]]
 ### [[04 CopyBuf]]
 ### [[04 CopyFrom]]
+### [[04 CountGroup]]
 ### [[04 Create]]
 ### [[04 CreateFrom]]
 ### [[04 CreateIndex]]
