@@ -16,5 +16,5 @@ Parameters
 |Value1|Variant|Value to be replaced.|
 |Value2|Variant|Replacement value.|
 
-Replace replaces all occurrences of the whole value Value1 with Value2 in the field/column identified by Field.
+ReplaceAll replaces all occurrences of the whole value Value1 with Value2 in the field/column identified by Field.
 
