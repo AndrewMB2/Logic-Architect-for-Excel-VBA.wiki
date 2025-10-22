@@ -14,7 +14,7 @@ Parameters
 |---|---|---|
 |Field|Variant (optional)|Field name or field number, or array of field names/numbers.|
 |FirstRow|Long (optional)|First row to be evaluated - if omitted, uses the first data row.|
-|LastRow|Long (optional)|last row to be evaluated - if omitted, uses the last data row.|
+|LastRow|Long (optional)|Last row to be evaluated - if omitted, uses the last data row.|
 |Criteria|Variant (optional)|Criteria formula or range.|
 |SortOutput|Boolean (optional)|If True, output will be sorted.|
 
