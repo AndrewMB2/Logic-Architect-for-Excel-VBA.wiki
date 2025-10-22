@@ -63,6 +63,7 @@
 ### [[04 RecValue]]
 ### [[04 RecValue2]]
 ### [[04 RemoveIndex]]
+### [[04 ReplaceAll]]
 ### [[04 SheetName]]
 ### [[04 Text]]
 ### [[04 Value]]
