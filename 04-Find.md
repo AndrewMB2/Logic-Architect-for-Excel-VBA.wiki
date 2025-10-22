@@ -13,6 +13,7 @@ Parameters
 |Name|Type|Description|
 |---|---|---|
 |Field|Variant|Field name or field number.|
+|Value|Variant|Value to be found.|
 
 Find finds the whole value in cell values in the specified field/column and returns the row number (first row is 1). It returns 0 if not found.
 
