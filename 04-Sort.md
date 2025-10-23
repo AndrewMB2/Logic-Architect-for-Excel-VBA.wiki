@@ -4,7 +4,7 @@ Sorts on one or more keys. Returns True is successful, otherwise false.
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;||||
 
