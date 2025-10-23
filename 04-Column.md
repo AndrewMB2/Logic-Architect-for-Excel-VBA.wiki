@@ -4,7 +4,7 @@ Returns the field/column number associated with the Field parameter.
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
