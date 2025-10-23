@@ -4,7 +4,7 @@ Deletes the current record. Returns True if successful, otherwise false.
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 ||&check;|&check;|&check;||
 
