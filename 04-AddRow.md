@@ -4,7 +4,7 @@ Adds a row or rows at the end. Returns the number of the last row, or -1 if an e
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
