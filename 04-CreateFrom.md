@@ -4,7 +4,7 @@ Creates a TableData, ArrData or RsetData object from another Xdata object. Retur
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|||
 
