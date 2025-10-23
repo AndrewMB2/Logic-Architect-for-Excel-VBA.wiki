@@ -4,7 +4,7 @@ Drops a row or rows from the end. Returns the number of the last row, or -1 if a
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
