@@ -66,6 +66,7 @@
 ### [[04 RemoveIndex]]
 ### [[04 ReplaceAll]]
 ### [[04 SheetName]]
+### [[04 Sort]]
 ### [[04 Text]]
 ### [[04 Value]]
 ### [[04 WriteBuf]]
