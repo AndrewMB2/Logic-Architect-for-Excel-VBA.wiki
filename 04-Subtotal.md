@@ -21,5 +21,5 @@ Parameters
 
 For TableData, implements the Range.Subtotal method, though simplifies the specification of fields as field names can be used rather than column numbers.
 
-Because Subtotal on worksheets in some cases can be very slow, a simplified form of Subtotal has been implemented in ArrData. Subfunction is ignored, and is always total; Summarybelowdata is ignored and is always below data. Replace is not present, subtotals are always added to the data. PageBreaks is not relevant. However it is possible to group by multiple fields (in which case the GroupBy parameter will be an array). The resulting ArrData object can simply be copied to a TableData object to produce a report with subtotals.
+Because Subtotal on worksheets in some cases can be very slow, a simplified form of Subtotal has been implemented in ArrData. SubFunction is ignored, and is always total; SummaryBelowData is ignored and is always below data. Replace is not present, subtotals are always added to the data. PageBreaks is not relevant. However it is possible to group by multiple fields (in which case the GroupBy parameter will be an array). The resulting ArrData object can simply be copied to a TableData object to produce a report with subtotals.
 
