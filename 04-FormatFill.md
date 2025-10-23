@@ -4,7 +4,7 @@ Fills formats and/or validation from those in the first row of data or Source if
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
