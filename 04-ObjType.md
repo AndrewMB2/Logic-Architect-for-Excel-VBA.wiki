@@ -4,7 +4,7 @@ Returns the type of a Xdata object as a string.
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
