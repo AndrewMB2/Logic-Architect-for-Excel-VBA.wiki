@@ -1,6 +1,6 @@
 # SetBorders method
 
-Sets all borders (headers optional). Returns True if successful, otherwise false.
+Sets all borders (headers optional). Returns True if successful, otherwise False.
 
 Applies to
 
