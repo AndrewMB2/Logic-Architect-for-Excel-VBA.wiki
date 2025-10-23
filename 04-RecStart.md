@@ -4,7 +4,7 @@ Moves to beginning position (before first record) while reading data in record m
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
