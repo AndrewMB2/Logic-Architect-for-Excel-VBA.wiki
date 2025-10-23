@@ -4,7 +4,7 @@ Copies the buffer from another TableData object. Returns True if successful, oth
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
