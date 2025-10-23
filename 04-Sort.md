@@ -18,7 +18,7 @@ Parameters
 |Order2|xlSortOrder enumeration (optional)|Second key sort order - the default is xlAscending.|
 |Key3|Variant (optional)|Name or number of the third key field.|
 |Order3|xlSortOrder enumeration (optional)|Third key sort order - the default is xlAscending.|
-|Key4|Variant (optional)|Name or number of the fourth key field.|
+|Key4|Variant (optional)|Name or number of the fourth key field (ArrData only).|
 |Order4|xlSortOrder enumeration (optional)|Fourth key sort order - the default is xlAscending (ArrData only).|
 |Key5|Variant (optional)|Name or number of the fifth key field (ArrData only).|
 |Order5|xlSortOrder enumeration (optional)|Fifth key sort order - the default is xlAscending (ArrData only).|
