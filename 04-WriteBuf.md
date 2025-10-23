@@ -4,7 +4,7 @@ Writes the requested row from the buffer. Returns True if successful, otherwise 
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
