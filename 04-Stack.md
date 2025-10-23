@@ -5,7 +5,7 @@ Returns stacked values from several columns.
 Applies to
 
 |TableData|ArrData|RsetData|Xdata|XShared|
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|||||
 |&check;|&check;|&check;|&check;|&check;|
 
 Parameters
