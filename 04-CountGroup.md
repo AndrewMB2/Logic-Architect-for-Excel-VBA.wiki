@@ -4,7 +4,7 @@ Counts the adjacent cells in the given column with the same value as the cell re
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
