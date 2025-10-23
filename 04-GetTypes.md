@@ -4,7 +4,7 @@ Returns the set of field data types.
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
