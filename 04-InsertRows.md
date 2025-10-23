@@ -4,7 +4,7 @@ Inserts a row or rows. Returns the number of the last row (-1 if an error).
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
