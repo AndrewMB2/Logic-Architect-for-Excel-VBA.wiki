@@ -29,8 +29,5 @@ Sort on TableData supports up to three keys. If you have more than three keys, j
 
 Sort on ArrData supports up to six keys. The sort uses the QuickSort algorithm which is not stable (i.e. it does not retain the sequence of records with equal keys). If this is needed, add an extra field, assign a record number to it with the Calc method using the inbuilt RecordNumber function, and use this as the last sort key.
 
-
-
-
-
+RsetData objects are normally sorted by putting an ORDER BY clause in the SQL
 
