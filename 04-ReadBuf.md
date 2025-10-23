@@ -4,7 +4,7 @@ Reads the requested row into the buffer. Returns True if successful, otherwise F
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
