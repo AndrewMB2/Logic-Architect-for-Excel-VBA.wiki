@@ -4,7 +4,7 @@ Returns or sets the record position when reading or writing data in record mode.
 
 Applies to
 
-|TableData|ArrData|Rsetdata|Xdata|XShared|
+|TableData|ArrData|RsetData|Xdata|XShared|
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
