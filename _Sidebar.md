@@ -19,6 +19,7 @@
 ### [[04 ClearBuf]]
 ### [[04 Column]]
 ### [[04 Columns]]
+### [[04 Compare]]
 ### [[04 CopyBuf]]
 ### [[04 CopyFrom]]
 ### [[04 CountGroup]]
