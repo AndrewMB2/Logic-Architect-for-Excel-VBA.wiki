@@ -1,6 +1,6 @@
 # CheckBlank method
 
-Returns True if all cells in the specified row are empty, empty strings, | or 0, otherwise False
+Returns True if all cells in the specified row are empty, empty strings, | or 0, otherwise False.
 
 Applies to
 
