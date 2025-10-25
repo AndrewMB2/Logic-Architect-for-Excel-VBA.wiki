@@ -1,0 +1,1 @@
+empty, empty strings, | or 0.
