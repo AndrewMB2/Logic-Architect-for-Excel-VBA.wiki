@@ -14,6 +14,7 @@
 ### [[04 AddRow]]
 ### [[04 BorderFill]]
 ### [[04 Buffer]]
+### [[04 CheckBlank]]
 ### [[04 CheckHeaders]]
 ### [[04 Clear]]
 ### [[04 ClearBuf]]
