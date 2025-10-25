@@ -68,6 +68,7 @@
 ### [[04 RecValue]]
 ### [[04 RecValue2]]
 ### [[04 RemoveIndex]]
+### [[04 RemoveSubtotal]]
 ### [[04 ReplaceAll]]
 ### [[04 SetBorders]]
 ### [[04 SheetName]]
