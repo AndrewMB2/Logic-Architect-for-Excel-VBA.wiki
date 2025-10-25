@@ -34,6 +34,7 @@
 ### [[04 DeleteRows]]
 ### [[04 DropRow]]
 ### [[04 Exists]]
+### [[04 Export]]
 ### [[04 Find]]
 ### [[04 FormatFill]]
 ### [[04 FormulaFill]]
