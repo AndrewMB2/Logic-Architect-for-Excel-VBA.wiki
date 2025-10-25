@@ -72,6 +72,7 @@
 ### [[04 RemoveIndex]]
 ### [[04 RemoveSubtotal]]
 ### [[04 ReplaceAll]]
+### [[04 SaveXML]]
 ### [[04 SetBorders]]
 ### [[04 SheetName]]
 ### [[04 Sort]]
