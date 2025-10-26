@@ -1,4 +1,4 @@
-# SaveXMLs method
+# SaveAllXML method
 
 Saves multiple ArrData objects as a XML file in PersistXML format. Returns True if successful, otherwise False.
 
