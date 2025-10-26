@@ -58,6 +58,7 @@
 ### [[04 Lookup]]
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
+### [[04 OpenXML]]
 ### [[04 PageBreak]]
 ### [[04 ReadBuf]]
 ### [[04 RecAdd]]
