@@ -41,4 +41,5 @@ Parameters
 |---|---|---|
 |FileName|Variant|Name/path of the file/object to be created from this data.|
 
-Creates a RsetData object and populates it with the data from a XML file. The recordset is opened forward only.
+Creates a RsetData object and populates it with the data from a XML file. The record set is opened forward only.
+
