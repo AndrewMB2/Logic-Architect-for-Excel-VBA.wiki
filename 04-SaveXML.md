@@ -20,5 +20,5 @@ Only the data is saved, but no indexes, formatting, formulas etc.
 
 For TableData, this method uses the range Value(xlRangeValueMSPersistXML) property, which attempts to deduce the data type of each column, but can give incorrect results where a column contains mixed types or blanks. If this is a problem, copy the data to a RsetData object first where you can set the data types.
 
-For ArrData, RsetData must also be present.
+For ArrData, RsetData must also be present. Multiple ArrData objects can be saved in a single xml file using SaveXMLs.
 
