@@ -18,3 +18,7 @@ TableData and ArrData support indexing to enable records to be easily located. R
 
 Tabledata indexes are maintained across most maintenance operations (though not operations such as Sort which make bulk changes). ArrData indexes are not maintained and must be recreated after any data changes.
 
+TableData indexes ignore empty records. ArrData indexes include empty records.
+
+On ArrData, the IndexMultiple property can be set to allow or not allow multiple records with the same key. The default is to allow multiple records.
+
