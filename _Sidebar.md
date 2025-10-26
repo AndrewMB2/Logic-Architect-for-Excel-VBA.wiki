@@ -17,6 +17,7 @@
 ### [[04 AdvancedFilter]]
 ### [[04 BorderFill]]
 ### [[04 Buffer]]
+### [[04 ChangeType]]
 ### [[04 CheckBlank]]
 ### [[04 CheckHeaders]]
 ### [[04 Clear]]
