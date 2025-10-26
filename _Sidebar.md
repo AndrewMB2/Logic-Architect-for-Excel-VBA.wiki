@@ -52,6 +52,7 @@
 ### [[04 GetUnique]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
+### [[04 IndexType]]
 ### [[04 Initialise]]
 ### [[04 InsertColumn]]
 ### [[04 InsertRows]]
