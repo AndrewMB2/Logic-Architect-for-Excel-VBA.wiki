@@ -11,6 +11,7 @@
 ### [[03.08 Handling Databases]]
 ## 04 Property and Method Reference
 ### [[04 AddColumn]]
+### [[04 AddField]]
 ### [[04 AddRow]]
 ### [[04 AdvancedFilter]]
 ### [[04 BorderFill]]
