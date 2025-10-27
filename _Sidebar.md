@@ -54,7 +54,7 @@
 ### [[04 GetType]]
 ### [[04 GetTypes]]
 ### [[04 GetUnique]]
-### [[04 Groupdata]]
+### [[04 GroupData]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
 ### [[04 IndexType]]
