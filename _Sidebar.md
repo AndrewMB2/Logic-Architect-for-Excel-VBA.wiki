@@ -45,6 +45,7 @@
 ### [[04 GetCell]]
 ### [[04 GetColHeader]]
 ### [[04 GetColumn]]
+### [[04 GetColumnData]]
 ### [[04 GetFormula]]
 ### [[04 GetHeader]]
 ### [[04 GetHeaders]]
