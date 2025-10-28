@@ -79,6 +79,7 @@
 ### [[04 RecValue2]]
 ### [[04 RemoveIndex]]
 ### [[04 RemoveSubtotal]]
+### [[04 Rename]]
 ### [[04 ReplaceAll]]
 ### [[04 SaveAllXML]]
 ### [[04 SaveXML]]
