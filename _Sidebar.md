@@ -26,6 +26,7 @@
 ### [[04 Columns]]
 ### [[04 Compare]]
 ### [[04 CopyBuf]]
+### [[04 CopyCsv2]]
 ### [[04 CopyFrom]]
 ### [[04 CopyWhere]]
 ### [[04 CountGroup]]
