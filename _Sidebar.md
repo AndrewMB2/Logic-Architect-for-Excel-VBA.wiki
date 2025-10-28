@@ -69,6 +69,7 @@
 ### [[04 ObjType]]
 ### [[04 OpenXML]]
 ### [[04 PageBreak]]
+### [[04 Pivot]]
 ### [[04 ReadBuf]]
 ### [[04 RecAdd]]
 ### [[04 RecClose]]
