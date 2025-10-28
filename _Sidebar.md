@@ -27,6 +27,7 @@
 ### [[04 Compare]]
 ### [[04 CopyBuf]]
 ### [[04 CopyFrom]]
+### [[04 CopyWhere]]
 ### [[04 CountGroup]]
 ### [[04 Create]]
 ### [[04 CreateFrom]]
