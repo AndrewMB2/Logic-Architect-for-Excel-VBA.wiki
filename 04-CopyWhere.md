@@ -16,3 +16,4 @@ Parameters
 |Criteria|Variant|Array of criteria or name of user defined function.|
 |Fields|Value, array or ParamArray|Fields to be copied.|
 
+CopyWhere copies data from Xd and appends the data to whatever may already be in the calling Xdata object, where the criteria conditions are satisfied. Fields is the list of fields to be copied. If no list of fields is supplied then all fields are copied which are present on both Xdata objects. If Fields is * then all fields from Xd are copied and must be present on the calling Xdata object.
