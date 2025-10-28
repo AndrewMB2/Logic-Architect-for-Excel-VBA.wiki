@@ -22,4 +22,5 @@ Criteria is an array of the fields and comparison values to be used (field name 
 
 All the comparison fields must be on the Arrdata object.
 
-CopyWhere also supports filtering with a user defined function. The name of the user defined function is supplied as the single criteria parameter.
+CopyWhere also supports filtering with a user defined function. The name of the user defined function is supplied as the single criteria parameter. For more information on writing user defined functions see Transforming Data.
+
