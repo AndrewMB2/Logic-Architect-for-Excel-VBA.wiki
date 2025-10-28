@@ -12,7 +12,7 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|Xd|Xdata object|Object from which data should be copied|
+|Xd|Xdata object|Object from which data should be copied.|
 |Criteria|Variant|Array of criteria or name of user defined function.|
 |Fields|Value, array or ParamArray|Fields to be copied.|
 
