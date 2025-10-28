@@ -25,7 +25,7 @@ WithHeaders determines whether a header is present on the csv file.
 
 WithQuotes determines whether to look for text quotes in csv data (double-quote characters are normally placed round data which contains the separator character). If True, the method will remove the double-quote characters and not treat these separator characters as separators. In this case double-quote characters inside the data are normally doubled up so it converts "" to " .
 
-Fields is the list of fields to be copied. If no list of fields is supplied then all fields are copied which are present on both Xdata objects. If Fields is * then all fields from Xd are copied and must be present on the calling Xdata object. If Fields is specified, the method skips records at the start of the file till a header matching the specified fields is found.
+Fields is the list of fields to be copied. If no list of fields is supplied then all fields are copied which are present on both the csv file and the calling ArrData object. If Fields is * then all fields from Xd are copied and must be present on the calling Xdata object. If Fields is specified, the method skips records at the start of the file till a header matching the specified fields is found.
 
 Processing stops if Terminator is encountered. Terminator can be an array of possible values. If no terminator is needed, Terminator should be set to Empty.
 
