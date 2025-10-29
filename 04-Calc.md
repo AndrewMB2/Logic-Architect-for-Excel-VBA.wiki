@@ -41,7 +41,7 @@ There are also some inbuilt calculation functions. To use these, the CalcProc pa
 |---|---|---|
 |RecordNumber|Creates a sequential record number|None.|
 |Expand|Creates an array of all the integer values between the two parameters.|Start value; End value.|
-|Combine|Creates an array combining the parameters (which may be arrays). Parameters must be either field names/numbers or literals. Literals may be preceded by $ to ensure they are not interpreted as field names. Fields or data to be combined. Data is combined as is (no extra " characters are added) though ToTextArray can be used first.|Fields/Values to be combined.|
+|Combine|Creates an array combining the parameters (which may be arrays). Parameters must be either field names/numbers or literals. Literals may be preceded by $ to ensure they are not interpreted as field names. Data is combined as is (no extra " characters are added) though ToTextArray can be used first.|Fields/Values to be combined.|
 |ToTextArray|Convert the parameter field to a single element text array.|Field to be converted.|
 |Total|Returns the total of the specified field using the specified group function (Sum, Count, Average, Max Min, First, Last).|Field to be totalled; group function.|
 |ConvertFrac|Converts a field in the format of a fraction to a numeric value.|Field to be converted.|
