@@ -45,6 +45,7 @@
 ### [[04 Filter]]
 ### [[04 Find]]
 ### [[04 FormatFill]]
+### [[04 Formula]]
 ### [[04 FormulaFill]]
 ### [[04 GetCell]]
 ### [[04 GetColHeader]]
