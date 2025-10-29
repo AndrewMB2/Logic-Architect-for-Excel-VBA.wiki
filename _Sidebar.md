@@ -56,6 +56,7 @@
 ### [[04 GetHeader]]
 ### [[04 GetHeaders]]
 ### [[04 GetIndex]]
+### [[04 GetOffset]]
 ### [[04 GetRange]]
 ### [[04 GetRow]]
 ### [[04 GetType]]
