@@ -18,6 +18,7 @@
 ### [[04 BorderFill]]
 ### [[04 Buffer]]
 ### [[04 Calc]]
+### [[04 CalcAll]]
 ### [[04 ChangeType]]
 ### [[04 CheckBlank]]
 ### [[04 CheckHeaders]]
