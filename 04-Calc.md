@@ -17,7 +17,7 @@ Parameters
 |Scratch|Range (optional)|Scratch area to be used for calculation.|
 |Params|Variant (optional)|Parameters where calculation is a user-defined function.|
 
-In order to carry out a calculation with a formula, specify the formula in the CalcProc parameter. This is a normal Excel formula (starting with a = character) but in place of cell references or data names, use the field name preceded and followed with a \` character. The calculation then replaces this with the actual value of the field in the record being calculated.
+In order to carry out a calculation with an Excel formula, specify the formula in the CalcProc parameter. This is a normal Excel formula (starting with a = character) but in place of cell references or data names, use the field name preceded and followed with a \` character. The calculation then replaces this with the actual value of the field in the record being calculated.
 
 There are two methods of calculation:
 
