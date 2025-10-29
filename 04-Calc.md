@@ -35,7 +35,7 @@ Arrays can be used in calculation just like Excel array constants, so any functi
 
 Do not use Excel functions which produce a result which spills into more than one cell.
 
-There are also some inbuilt calculation functions. To use these, in the Calc or Formula method the second parameter will be the name of the function and the subsequent parameters will any parameters used by the function. These are:
+There are also some inbuilt calculation functions. To use these, the CalcProc parameter will be the name of the function and the Param parameter will be an array of parameters used by the function. These are:
 
 |Name|Purpose|Parameters|
 |---|---|---|
