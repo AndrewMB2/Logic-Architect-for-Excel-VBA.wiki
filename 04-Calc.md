@@ -47,4 +47,5 @@ There are also some inbuilt calculation functions. To use these, in the Calc or 
 |ConvertFrac|Converts a field in the format of a fraction to a numeric value.|Field to be converted.|
 |RegExpr|Extracts part of a field using a regular expression. A guide to Microsoft regular expressions can be found [here](https://learn.microsoft.com/en-us/previous-versions//6wzad2b2(v=vs.85)) . Every record must match the whole regular expression. If the constant RegexMode is set to True at the top of XShared, it uses Microsoft VBScript Regular Expressions 5.5, otherwise it uses Jscript (Microsoft have indicated that VBScript will be withdrawn at some point). The global parameter is not used in this implementation, only the first match will be used.|Field; Pattern; IgnoreCase; Global; Match number (0 based).|
 
-It is also possible to write your own calculation function (see below).
+It is also possible to write your own calculation function. The name of the user defined function is supplied as the CalcProc parameter. For more information on writing user defined functions see Transforming Data.
+
