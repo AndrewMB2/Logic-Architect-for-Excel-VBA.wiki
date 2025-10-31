@@ -63,6 +63,7 @@
 ### [[04 GetType]]
 ### [[04 GetTypes]]
 ### [[04 GetUnique]]
+### [[04 Group]]
 ### [[04 GroupData]]
 ### [[04 HasError]]
 ### [[04 HdrRange]]
