@@ -93,6 +93,7 @@
 ### [[04 RemoveSubtotal]]
 ### [[04 Rename]]
 ### [[04 ReplaceAll]]
+### [[04 RestoreTypes]]
 ### [[04 SaveAllXML]]
 ### [[04 SaveXML]]
 ### [[04 SetBorders]]
