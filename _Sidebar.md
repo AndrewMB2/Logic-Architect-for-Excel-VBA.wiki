@@ -103,6 +103,7 @@
 ### [[04 Text]]
 ### [[04 TextFields]]
 ### [[04 ThisObjName]]
+### [[04 Total]]
 ### [[04 ToHeader]]
 ### [[04 Ungroup]]
 ### [[04 Value]]
