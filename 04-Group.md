@@ -15,7 +15,9 @@ Parameters
 |GroupFields|Value or array|The fields to be summarised.|
 |GroupFunctions|Value or array|The summarisation functions to be used.|
 
-The user specifies which fields are to be grouped (in the GroupFields parameter) and what function is to be applied when grouping the data (in the GroupFunctions parameter). All the fields not specified are treated as key fields, i.e. all records for which all these fields are equal are grouped together. Group functions are:
+The user specifies which fields are to be grouped (in the GroupFields parameter) and what function is to be applied when grouping the data (in the GroupFunctions parameter). Where there are multiple fields, the group function will be in the position in GroupFunctions corresponding to the field it applies to in GroupFields.
+
+All the fields not specified are treated as key fields, i.e. all records for which all these fields are equal are grouped together. Group functions are:
 
 - Sum totals the values
 - Count counts the values
