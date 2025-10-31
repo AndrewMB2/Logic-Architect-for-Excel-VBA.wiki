@@ -25,13 +25,11 @@ ArrData provides the functionality to group data. The user specifies which field
 - First returns the first value
 - Last returns the last value
 - UniqueList returns a comma-separated list of unique values, with a space after the comma
-- NumArray creates an array (values separated by commas enclosed in {} brackets)
-- TextArray creates a text array (values delimited by double quote characters separated by commas enclosed in {} brackets)
+- NumArray creates an array normally of numeric or date data (values as text separated by commas enclosed in {} brackets)
+- TextArray creates a text array (values as text delimited by double quote characters separated by commas enclosed in {} brackets)
 - ArrArray creates a 2-dimensional array from 1-dimensional arrays (each set of values separated by semicolons enclosed in {} brackets)
 
-More information on arrays can be found in 
+More information on arrays can be found in Transforming Data.
 
+The user can write their own group function if required. More information on user defined functions can be found in Transforming Data.
 
-). The user can write their own group function if required (see below).
-
-In addition ArrData supports arrays which can be created by grouping. An array is text enclosed in {} brackets, so looks exactly like an Excel array. The group function NumArray lists the items with commas as separators, TextArray also places " (double-quote) characters round each item. It is also possible to create a 2-dimensional array by grouping 1-dimensional arrays - the groups use semi-colon as the separator again exactly as an Excel array. If the field is not a text field, it is converted to a text field in order to store the array.
