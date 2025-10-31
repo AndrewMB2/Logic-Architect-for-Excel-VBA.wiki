@@ -71,6 +71,7 @@
 ### [[04 InsertRows]]
 ### [[04 LeftJoin]]
 ### [[04 Lookup]]
+### [[04 Match]]
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
 ### [[04 OpenXML]]
