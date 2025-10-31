@@ -35,10 +35,10 @@ In the case of text arrays, certain characters are replaced by escape sequences
 
 |Character|Escape sequence|
 |:---:|:---:|
-|\\|\\1|
+| \\ |\\1|
 |,|\\2|
 |;|\\3|
-|"\\\4|
+|"|\\4|
 
 These are restored back to the original characters when the data is ungrouped.
 
