@@ -9,3 +9,4 @@ Applies to
 ||&check;||||
 
 Grouping data to any type of array converts the field to a text field. Afte it has been ungrouped, RestoreTypes will restore all such fields to the data type they were before the group operation.
+
