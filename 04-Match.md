@@ -23,9 +23,9 @@ Match can be used to carry out exact or approximate matches and identify the mat
 
 The user specifies which fields must match exactly (the join fields) and then specifies one field for the exact/approximate match (the match field) and the match type
 
-- MatchMaxLE Finds the largest value less than or equal to the value being matched.
-- MatchEqual Finds a value equal to the value being matched.
-- MatchMinGE Finds the smallest value greater or equal to the value being matched.
+- MatchMaxLE finds the largest value less than or equal to the value being matched.
+- MatchEqual finds a value equal to the value being matched.
+- MatchMinGE finds the smallest value greater or equal to the value being matched.
 
 It then brings in the value found to a specified field in the calling ArrData object, or a default value if nothing is found. All join fields and the match field must have the same name in both objects. The calling ArrData object must be sorted in order of the join fields and the match field.
 
