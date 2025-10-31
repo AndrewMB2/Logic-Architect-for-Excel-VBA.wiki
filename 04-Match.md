@@ -19,7 +19,7 @@ Parameters
 |Default|Variant|Default value to be used where there is no match.|
 |JoinFields|Value, array or ParamArray|List of fields (if any) to be matched exactly before the match operation starts.|
 
-Match can be used to carry out exact or approximate matches and identify the matching data and which records do not match.
+Match can be used to carry out exact or approximate matches and identify the matching data and which records do not match. It carries out a binary search.
 
 The user specifies which fields must match exactly (the join fields) and then specifies one field for the exact/approximate match (the match field) and the match type
 
@@ -27,5 +27,5 @@ The user specifies which fields must match exactly (the join fields) and then sp
 - MatchEqual finds a value equal to the value being matched.
 - MatchMinGE finds the smallest value greater or equal to the value being matched.
 
-It then brings in the value found to a specified field in the calling ArrData object, or a default value if nothing is found. All join fields and the match field must have the same name in both objects. The calling ArrData object must be sorted in order of the join fields and the match field.
+It then brings in the value found to a specified field in the calling ArrData object, or a default value if nothing is found. All join fields and the match field must have the same name in both objects. The calling ArrData object must be sorted in order of the join fields and the match field in all cases.
 
