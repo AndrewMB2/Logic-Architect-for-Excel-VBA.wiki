@@ -31,6 +31,8 @@ All the fields not specified are treated as key fields, i.e. all records for whi
 - TextArray creates a text array (values as text delimited by double quote characters separated by commas enclosed in {} brackets)
 - ArrArray creates a 2-dimensional array from 1-dimensional arrays (each set of values separated by semicolons enclosed in {} brackets)
 
+Where the group function is any type of array, the field is first converted to a text field if necessary. This can be reversed using RestoreTypes after an ungroup operation.
+
 In the case of text arrays, certain characters are replaced by escape sequences
 
 |Character|Escape sequence|
