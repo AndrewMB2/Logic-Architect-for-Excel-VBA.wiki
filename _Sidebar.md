@@ -35,6 +35,7 @@
 ### [[04 Create]]
 ### [[04 CreateFrom]]
 ### [[04 CreateIndex]]
+### [[04 CrossProduct]]
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
 ### [[04 DeleteColumn]]
