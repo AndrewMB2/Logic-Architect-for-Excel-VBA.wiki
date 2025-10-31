@@ -22,3 +22,5 @@ Escape characters in text arrays are restored to their original characters (see 
 
 If a field has been converted to text by a Group operation, it remains text after the Ungroup but all such fields can be restored to their original types using RestoreTypes.
 
+After a group/ungroup operation, the ArrData object will have the same number of records it had before and array fields will be as they were before.
+
