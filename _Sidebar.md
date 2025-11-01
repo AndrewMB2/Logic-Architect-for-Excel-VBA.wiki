@@ -76,6 +76,7 @@
 ### [[04 Match]]
 ### [[04 NumFormatFill]]
 ### [[04 ObjType]]
+### [[04 OpenBin]]
 ### [[04 OpenXML]]
 ### [[04 PageBreak]]
 ### [[04 Pivot]]
