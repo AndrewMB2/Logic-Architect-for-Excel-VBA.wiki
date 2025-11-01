@@ -14,7 +14,7 @@ The main features are:
 - In addition to high level procedures (such as left join, unpivot, etc.) access is also provided to individual records and fields.
 - Calculation is done with Excel formulae. Regular Expressions are supported for data extraction.
 - User defined functions in VBA are supported.
-- It provides an easy way to use SQL on data in the same workbook, or to maintain workbook data in an Access database.
+- It provides an easy way to use SQL on data in the same workbook, to maintain workbook data in an Access database or save it in other formats.
 - It is straightforward to create reports and ensure that formulae are protected and formatting is applied.
 - It runs on all versions of Excel from 2007 onwards.
 
