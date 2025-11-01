@@ -95,6 +95,7 @@
 ### [[04 ReplaceAll]]
 ### [[04 RestoreTypes]]
 ### [[04 SaveAllXML]]
+### [[04 SaveBin]]
 ### [[04 SaveXML]]
 ### [[04 SetBorders]]
 ### [[04 SheetName]]
