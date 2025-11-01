@@ -8,7 +8,7 @@ Logic Architect for Excel/VBA is a toolset for manipulating tabular data efficie
 The main features are:
 
 - It provides extensive facilities for manipulating data on worksheets and in databases.
-- It provides a wide range of data transformations
+- It provides a wide range of data transformations.
 - It provides a full object model for use in VBA where parameters are easy to change.
 - Methods can be called individually so can be placed where required in VBA code.
 - In addition to high level procedures (such as left join, unpivot, etc.) access is also provided to individual records and fields.
