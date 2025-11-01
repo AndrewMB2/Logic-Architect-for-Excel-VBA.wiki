@@ -14,7 +14,7 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|FileName|Variant|Name/path of the file/object to be created from this data.|
+|FileName|Variant|Name/path of the file/object containing this data.|
 |TableStart|Range (optional)|The start position on the worksheet where the header row will be placed.|
 |VariableWidth|Boolean (optional)|Indicates that the number of fields may vary from one call to the next.|
 
@@ -28,7 +28,7 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|FileName|Variant|Name/path of the file/object to be created from this data.|
+|FileName|Variant|Name/path of the file/object containing this data.|
 
 Creates an ArrData object and populates it with the data from a XML file. RsetData must also be present. 
 
@@ -39,7 +39,7 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|FileName|Variant|Name/path of the file/object to be created from this data.|
+|FileName|Variant|Name/path of the file/object containing this data.|
 
 Creates a RsetData object and populates it with the data from a XML file. The record set is opened forward only.
 
