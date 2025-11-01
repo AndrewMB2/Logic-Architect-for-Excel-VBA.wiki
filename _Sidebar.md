@@ -91,7 +91,7 @@
 ### [[04 RecStart]]
 ### [[04 RecValue]]
 ### [[04 RecValue2]]
-### [[04 RefrehPivot]]
+### [[04 RefreshPivot]]
 ### [[04 RemoveIndex]]
 ### [[04 RemoveSubtotal]]
 ### [[04 Rename]]
