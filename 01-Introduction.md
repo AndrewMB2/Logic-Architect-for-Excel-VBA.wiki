@@ -37,6 +37,7 @@ It is written so that:
 It is available for Windows and Mac, though:
 
 - The database component is not available on a Mac, as ADODB is not supported.
+- Regular expressions are not supported on the Mac.
 - The Windows version makes extensive use of the Dictionary object. This is not available on a Mac, and so a Dictionary.cls class module has been provided which can be used instead.
 - Problems have occasionally been encountered as a result of incompatibilities between VBA on the Mac and on Windows. All known problems have been fixed.
 
