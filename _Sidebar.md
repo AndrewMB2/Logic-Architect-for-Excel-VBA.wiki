@@ -43,6 +43,7 @@
 ### [[04 DropField]]
 ### [[04 DropRow]]
 ### [[04 Exists]]
+### [[04 ExtractXML]]
 ### [[04 Export]]
 ### [[04 Filter]]
 ### [[04 Find]]
