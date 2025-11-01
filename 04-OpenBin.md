@@ -1,4 +1,4 @@
-# SaveBin method
+# OpenBin method
 
 Opens a binary file. Returns True if successful, otherwise False.
 
