@@ -1,6 +1,6 @@
 # CnFileName property
 
-Connection string.
+Connection file name.
 
 Applies to
 
