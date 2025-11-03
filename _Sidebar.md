@@ -99,6 +99,7 @@
 ### [[04 Rename]]
 ### [[04 ReplaceAll]]
 ### [[04 RestoreTypes]]
+### [[04 Rsett]]
 ### [[04 SaveAllXML]]
 ### [[04 SaveBin]]
 ### [[04 SaveXML]]
