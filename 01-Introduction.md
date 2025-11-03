@@ -7,7 +7,8 @@ Logic Architect for Excel/VBA is a toolset for manipulating tabular data efficie
 
 The main features are:
 
-- It provides extensive facilities for manipulating data on worksheets and in databases.
+- It provides extensive facilities for manipulating data on worksheets
+- Databases can be created, maintained (including adding new tables) and queried with SQL.
 - It provides a wide range of data transformations.
 - It provides a full object model for use in VBA where parameters are easy to change.
 - Methods can be called individually so can be placed where required in VBA code.
@@ -18,7 +19,7 @@ The main features are:
 - It is straightforward to create reports and ensure that formulae are protected and formatting is applied.
 - It runs on all versions of Excel from 2007 onwards.
 
-Get and Transform in Excel is frequently used to transform data, though it does not directly support Excel formulae or allow access to individual records. Queries can be run from VBA, but if they need to be altered this requires editing the M code created by the Get and Transform user interface. Logic Architect provides most of the transformations which are required in practice in a way which is easier to use in VBA, more flexible and frequently faster.
+Get and Transform in Excel is frequently used to transform data and provides a user interface, though it does not use Excel formulae for calculation or allow access to individual records. If this needs to form part of a VBA application, queries can be run from VBA, but if they need to be altered this requires editing the M code created by the Get and Transform user interface. Logic Architect provides most of the transformations which are required in practice in a way which is easier to use in VBA, more flexible and frequently faster.
 
 Logic Architect is written as a set of class modules:
 
