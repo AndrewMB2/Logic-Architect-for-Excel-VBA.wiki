@@ -1,6 +1,6 @@
 # CreateDatabase method
 
-Creates a new Access database.
+Creates a new Access database. Returns True if successful, otherwise False.
 
 Applies to
 
