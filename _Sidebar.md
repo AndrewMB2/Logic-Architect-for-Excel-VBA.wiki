@@ -38,6 +38,7 @@
 ### [[04 CreateDatabase]]
 ### [[04 CreateFrom]]
 ### [[04 CreateIndex]]
+### [[04 CreateTable]]
 ### [[04 CrossProduct]]
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
