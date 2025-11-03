@@ -44,6 +44,7 @@
 ### [[04 DeleteRows]]
 ### [[04 DropField]]
 ### [[04 DropRow]]
+### [[04 ErrNumber]]
 ### [[04 Exists]]
 ### [[04 ExtractXML]]
 ### [[04 Export]]
