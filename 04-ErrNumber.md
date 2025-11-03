@@ -1,6 +1,6 @@
 # ErrNumber property
 
-Connection file name.
+Error number.
 
 Applies to
 
