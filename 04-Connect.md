@@ -18,7 +18,7 @@ Parameters
 |InitialCatalog|String (optional)|For SQL Server this is the Initial Catalog parameter in the connection string; For MySQL this is the Database parameter in the connection string; not used for other databases.|
 |UserID|String (optional)|For SQL Server this is the User ID parameter in the connection string; for MySQL this is the UID parameter in the connection string; not used for other databases.|
 |Password|String (optional)|For SQL Server this is the Password parameter in the connection string; for MySQL this is the PWD parameter in the connection string; not used for other databases.|
-|CursorLocation|adCursorLocation enumeration (optional)|Cursor location; this parameter can normally be ignored as the correct cursor location will be set for each database. For more information see [this Microsoft webpage](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cursorlocation-property-ado).|
+|CursorLocation|adCursorLocation enumeration (optional)|Cursor location; this parameter can normally be ignored as the correct cursor location will then be set for each database. For more information see [this Microsoft webpage](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cursorlocation-property-ado).|
 
 Connect connects to one of the supported databases. The type of database is specified in the ConnType parameter and can be one of:
 
@@ -30,3 +30,6 @@ Connect connects to one of the supported databases. The type of database is spec
 |cnSQLServer|Microsoft SQL Server|
 |cnMySql|MySQL|
 |cnDBISAM|DBISAM (Elevate Software)|
+
+If the method fails, the error number is stored in the RsetData object's ErrNumber property.
+
