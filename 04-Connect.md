@@ -12,7 +12,7 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|Filename|String|Name/path of the database to connect.|
+|Filename|String|Name/path or url/IP address of the database to connect.|
 |ConnType|CnType enumeration|Type of database to connect (see below).|
 |IMEX|Integer (optional)|IMEX=1 tells the driver to always read "intermixed" data columns as text, though the connection is then read only.|
 |InitialCatalog|String (optional)|For SQL Server this is the Initial Catalog parameter in the connection string; For MySQL this is the Database parameter in the connection string; not used for other databases.|
