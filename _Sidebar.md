@@ -37,6 +37,7 @@
 ### [[04 CopyWhere]]
 ### [[04 CountGroup]]
 ### [[04 Create]]
+### [[04 CreateConnection]]
 ### [[04 CreateDatabase]]
 ### [[04 CreateFrom]]
 ### [[04 CreateIndex]]
