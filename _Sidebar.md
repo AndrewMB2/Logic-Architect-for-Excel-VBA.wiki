@@ -29,6 +29,7 @@
 ### [[04 Columns]]
 ### [[04 Compare]]
 ### [[04 Connect]]
+### [[04 ConnectFrom]]
 ### [[04 Connx]]
 ### [[04 CopyBuf]]
 ### [[04 CopyCsv2]]
