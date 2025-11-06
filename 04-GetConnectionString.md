@@ -19,4 +19,19 @@ Parameters
 |UserID|String (optional)|For SQL Server this is the User ID parameter in the connection string; for MySQL this is the UID parameter in the connection string; not used for other databases.|
 |Password|String (optional)|For SQL Server this is the Password parameter in the connection string; for MySQL this is the PWD parameter in the connection string; not used for other databases.|
 
-GetConnectionString is only called directly by the user when using the CreateConnection method.
+GetConnectionString is only called directly by the user when using the CreateConnection method on a RsetData object which has not already been connected to a database.
+
+The type of database is specified in the ConnType parameter and can be one of:
+
+|Value|Database|
+|---|---|
+|cnExcel12xml|Excel workbook in open XML format|
+|cnExcel12|Excel workbook in binary format|
+|cnAccess|Microsoft Access|
+|cnSQLServer|Microsoft SQL Server|
+|cnMySql|MySQL|
+|cnDBISAM|DBISAM (Elevate Software)|
+
+The appropriate type of cursor is also retrieved.
+
+
