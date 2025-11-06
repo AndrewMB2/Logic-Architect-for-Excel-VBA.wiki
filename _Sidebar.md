@@ -61,6 +61,7 @@
 ### [[04 GetColHeader]]
 ### [[04 GetColumn]]
 ### [[04 GetColumnData]]
+### [[04 GetConnectionString]]
 ### [[04 GetFormula]]
 ### [[04 GetHeader]]
 ### [[04 GetHeaders]]
