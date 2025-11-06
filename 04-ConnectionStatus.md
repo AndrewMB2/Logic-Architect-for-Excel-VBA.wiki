@@ -1,0 +1,1 @@
+default 2 is for SQL. 3 for Table, 1 for OLAP cube.
