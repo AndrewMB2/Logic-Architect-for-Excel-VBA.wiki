@@ -12,7 +12,7 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|SQL|String|SQL SELECT statement to be executed.|
+|SQL|String|SQL statement to be executed.|
 
 Execute is used with SQL statements which do not return a recordset such as DELETE.
 
