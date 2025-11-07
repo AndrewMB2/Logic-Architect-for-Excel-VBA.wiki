@@ -8,5 +8,5 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |||&check;|||
 
-If an error occurs during a connect or recordset open or execute operation, in addition to the normal error processing the error number is stored in the ErrNumber property to assist with problem solving.
+If an error occurs during a number of the RsetData methods, in addition to the normal error processing the error number is stored in the ErrNumber property to assist with problem solving. See individual methods for details.
 
