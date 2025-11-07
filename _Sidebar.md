@@ -69,6 +69,7 @@
 ### [[04 GetHeaders]]
 ### [[04 GetIndex]]
 ### [[04 GetOffset]]
+### [[04 GetQueryTable]]
 ### [[04 GetRange]]
 ### [[04 GetRow]]
 ### [[04 GetType]]
