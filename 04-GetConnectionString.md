@@ -19,7 +19,7 @@ Parameters
 |UserID|String (optional)|For SQL Server this is the User ID parameter in the connection string; for MySQL this is the UID parameter in the connection string; not used for other databases.|
 |Password|String (optional)|For SQL Server this is the Password parameter in the connection string; for MySQL this is the PWD parameter in the connection string; not used for other databases.|
 
-GetConnectionString is only called directly by the user when using the CreateConnection method on a RsetData object which has not already been connected to a database.
+GetConnectionString is only called directly by the user when using the CreateConnection method or the GetQueryTable method on a RsetData object which has not already been connected to a database.
 
 The type of database is specified in the ConnType parameter and can be one of:
 
