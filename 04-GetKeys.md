@@ -16,3 +16,5 @@ Parameters
 
 This method can be used to retrieve the names of the keys of a table, for use with the UpdateFrom method. It makes use of the recordset, any previous contents will be lost and so it may need to be reloaded using RsetOpen. It requires ADODB OpenSchema(adSchemaPrimaryKeys) which may not be supported on all databases - it has been tested on Microsoft Access.
 
+If the method fails, the error number is stored in the RsetData object's ErrNumber property.
+
