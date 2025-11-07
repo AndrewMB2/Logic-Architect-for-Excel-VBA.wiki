@@ -35,6 +35,8 @@ It is written so that:
 - Many operations match field names automatically between different objects, allowing code to be written very simply, though additional parameters can be provided to override the default behaviour.
 - Where procedures take a list of parameters (for example, a list of fields) this can either be written as a ParamArray list at the end of the procedure call or as an array of values. A single parameter is just specified individually. Where there are no parameters, they can simply be omitted, or the values Empty, Null or an empty array Array() can be used. It is also possible to specify a single element array containing an array.
 
+When programming in VBA, intermediate data can normally be stored in ArrData objects, so arrays are seldom needed. Any complex logic can be put in user defined function, eliminating the need for loops in most cases. So the program code frequently consists of a simple sequence of calls to the methods/properties of one of the Logic Architect objects.
+
 It is available for Windows and Mac, though:
 
 - The database component is not available on a Mac, as ADODB is not supported.
