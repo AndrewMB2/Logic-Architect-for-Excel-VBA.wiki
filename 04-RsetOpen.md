@@ -19,3 +19,6 @@ Parameters
 |Silent|Boolean (optional)|If True, any error message is output in the VBA immediate pabe rather than to the user.|
 
 The RsetData object must have first been connected to a database.
+
+If the method fails, the error number is stored in the RsetData object's ErrNumber property.
+
