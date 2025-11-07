@@ -13,6 +13,6 @@ Parameters
 |Name|Type|Description|
 |---|---|---|
 |SQL|String|SQL SELECT statement to query the database.|
-|CursorType|adCursorType enumeration|Cursor type - the default is adOpenStatic which is sufficient for most purposes.
+|CursorType|adCursorType enumeration|Cursor type - the default is adOpenStatic which is sufficient for most purposes.For more information see [this Microsoft web page]{https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cursortype-property-ado).|
 
 The RsetData object must have first been connected to a database.
