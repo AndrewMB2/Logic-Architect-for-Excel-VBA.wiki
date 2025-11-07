@@ -16,7 +16,7 @@ Parameters
 |CursorType|adCursorType enumeration (optional)|Cursor type - the default is adOpenStatic which is sufficient for most purposes. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cursortype-property-ado).|
 |LockType|adLockType enumeration (optional)|Lock type - the default is adLockOptimistic which is sufficient for most purposes. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/locktype-property-ado).|
 |CacheSize|Variant (optional)|Cache size. Can normally be ignored. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cachesize-property-ado).|
-|Silent|Boolean (optional)|If True, any error message is output in the VBA immediate pabe rather than to the user.|
+|Silent|Boolean (optional)|If True, any error message is output in the VBA immediate pane rather than to the user.|
 
 The RsetData object must have first been connected to a database.
 
