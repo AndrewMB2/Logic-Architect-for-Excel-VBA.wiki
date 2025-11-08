@@ -20,7 +20,7 @@ Parameters
 
 GetQueryTable creates a query table at the location specified by the TableRange parameter. Any existing query table on this worksheet is first deleted. Any table with the name specified by the TableName parameter is first deleted.
 
-If the RsetData object is already connected to a database, the existing connection string is used, otherwise the GetConnectionString method must be used first.
+If the RsetData object is already connected to a database, the existing connection string is used, otherwise (for supported databases) the GetConnectionString method must be used first.
 
 The query table is set not to maintain the connection (the method can be rerun if required).
 
