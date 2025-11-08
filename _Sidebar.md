@@ -96,6 +96,7 @@
 ### [[04 Pivot]]
 ### [[04 ReadBuf]]
 ### [[04 RecAdd]]
+### [[04 RecBOF]]
 ### [[04 RecClose]]
 ### [[04 RecDelete]]
 ### [[04 RecEOF]]
