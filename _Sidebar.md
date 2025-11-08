@@ -99,6 +99,7 @@
 ### [[04 RecBOF]]
 ### [[04 RecClose]]
 ### [[04 RecDelete]]
+### [[04 RecEnd]]
 ### [[04 RecEOF]]
 ### [[04 RecNext]]
 ### [[04 RecPos]]
