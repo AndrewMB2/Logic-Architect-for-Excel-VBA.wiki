@@ -60,6 +60,7 @@
 ### [[04 FormatFill]]
 ### [[04 Formula]]
 ### [[04 FormulaFill]]
+### [[04 GetArray]]
 ### [[04 GetCell]]
 ### [[04 GetColHeader]]
 ### [[04 GetColumn]]
