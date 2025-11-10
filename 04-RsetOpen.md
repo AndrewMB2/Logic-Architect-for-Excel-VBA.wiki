@@ -20,7 +20,7 @@ Parameters
 
 The RsetData object must have first been connected to a database.
 
-The method attempts to apply the cursor type specified (default is a static cursor). But not all cursor types are supported for all cursor locations (cursor location is set by the Connect method). For example if the cursor type is client, it is only possible to create a static cursor, but if the cursor location is server, a static cursor is not supported and a keyset cursor will be created if static is requested. For more information see the Microsoft web page referenced above.
+The method attempts to apply the cursor type specified (default is a static cursor). But not all cursor types are supported for all cursor locations (cursor location is set by the Connect method). For example if the cursor location is client, it is only possible to create a static cursor, but if the cursor location is server, a static cursor is not supported and a keyset cursor will be created if static is requested. For more information see the Microsoft web page referenced above.
 
 If the method fails, the error number is stored in the RsetData object's ErrNumber property.
 
