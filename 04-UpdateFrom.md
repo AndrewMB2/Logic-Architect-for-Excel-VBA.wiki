@@ -23,3 +23,11 @@ UpdateFrom can be used in a multiuser environment, though:
 
 - The recordset should not be requeried before updating, doing so would result in the loss of any updates done by other users.
 - If the cursor is static, then any updates to records by other users since the original query was run will not be affected.
+- If the cursor is keyset, then any updates to records or deletes by other users since the original query was run will be reversed and the database will be left with exactly the records in Xd.
+- If the cursor is dynamic, then the behaviour is as above for keyset and any inserts by other users will also be reversed.
+
+For this reason a static cursor (which requires a local cursor) is usually the most appropriate.
+
+Where the key is an autonumber field (which must be the first field in the recordset) then any records added by UpdateFrom will acquire new numbers set by the autonumber algorithm.
+
+
