@@ -19,5 +19,5 @@ Parameters
 
 CreateConnection creates a workbook connection from a previously created connection string for one of the databases supported by the Connect method (or replaces any existing workbook connection with this name). If Connect has already been run, then it is sufficient to run CreateConnection. If Connect has not been run, then it is possible to use GetConnectionString to get the connection string before running CreateConnection.
 
-The cursor location appropriate to the type of database is placed in brackets at the end of the description, from which it is retrieved by the ConnectFrom method.
+The default cursor location for the type of database is placed in brackets at the end of the description (see Connect), from which it is retrieved by the ConnectFrom method.
 
