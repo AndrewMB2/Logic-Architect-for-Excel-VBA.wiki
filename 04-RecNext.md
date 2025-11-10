@@ -8,7 +8,7 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
-For RsetData, if there is an error, any update is cancelled.
+For RsetData, the method skips any records which have been deleted by another user. These can still be reached in the recordset, but any attempt to access the data produces an error. RecNext skips over these records till it reaches an accessible record or the end of the recordset. If there is an error, any update is cancelled.
 
 When reading records in a loop, testing the return value from RecNext is the most convenient way to determine if there are no more records in order to end the loop.
 
