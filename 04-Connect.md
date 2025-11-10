@@ -22,14 +22,14 @@ Parameters
 
 Connect connects to one of the supported databases. The type of database is specified in the ConnType parameter and can be one of:
 
-|Value|Database|
+|Value|Database|Default cursor location|
 |---|---|
-|cnExcel12xml|Excel workbook in open XML format|
-|cnExcel12|Excel workbook in binary format|
-|cnAccess|Microsoft Access|
-|cnSQLServer|Microsoft SQL Server|
-|cnMySql|MySQL|
-|cnDBISAM|DBISAM (Elevate Software)|
+|cnExcel12xml|Excel workbook in open XML format|Server|
+|cnExcel12|Excel workbook in binary format|Server|
+|cnAccess|Microsoft Access|Server|
+|cnSQLServer|Microsoft SQL Server|Client|
+|cnMySql|MySQL|Client|
+|cnDBISAM|DBISAM (Elevate Software)|Client|
 
 If the method fails, the error number is stored in the RsetData object's ErrNumber property.
 
