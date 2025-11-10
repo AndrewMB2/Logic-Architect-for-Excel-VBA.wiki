@@ -132,6 +132,7 @@
 ### [[04 Total]]
 ### [[04 ToHeader]]
 ### [[04 Ungroup]]
+### [[04 UpdateFrom]]
 ### [[04 Value]]
 ### [[04 UnPivot]]
 ### [[04 WriteBuf]]
