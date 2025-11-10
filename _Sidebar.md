@@ -103,6 +103,7 @@
 ### [[04 RecDelete]]
 ### [[04 RecEnd]]
 ### [[04 RecEOF]]
+### [[04 RecExists]]
 ### [[04 RecNext]]
 ### [[04 RecPos]]
 ### [[04 RecPrev]]
