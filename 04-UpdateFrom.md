@@ -13,7 +13,7 @@ Parameters
 |Name|Type|Description|
 |---|---|---|
 |Xd|Xdata|The Xdata object from which the data will be updated.|
-|KeySet|Value, array of ParamArray|Keys for the database table. If there is a single autonumber key (which must be the first field in the recordset) enter 0.|
+|KeySet|Value, array or ParamArray|Keys for the database table. If there is a single autonumber key (which must be the first field in the recordset) enter 0.|
 
 UpdateFrom updates a RsetData object from another Xdata object. Changed records are updated, removed records are deleted, new records are added and unchanged records remain unchanged.
 
