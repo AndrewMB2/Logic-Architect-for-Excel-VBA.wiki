@@ -23,7 +23,7 @@ Parameters
 Connect connects to one of the supported databases. The type of database is specified in the ConnType parameter and can be one of:
 
 |Value|Database|Default cursor location|
-|---|---|
+|---|---|---|
 |cnExcel12xml|Excel workbook in open XML format|Server|
 |cnExcel12|Excel workbook in binary format|Server|
 |cnAccess|Microsoft Access|Server|
