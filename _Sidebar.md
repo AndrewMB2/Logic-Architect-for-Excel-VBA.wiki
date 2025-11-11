@@ -47,6 +47,7 @@
 ### [[04 CrossProduct]]
 ### [[04 DataRange]]
 ### [[04 DataRowCount]]
+### [[04 DefShowMode]]
 ### [[04 DeleteColumn]]
 ### [[04 DeleteRows]]
 ### [[04 DropField]]
