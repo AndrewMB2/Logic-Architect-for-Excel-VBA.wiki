@@ -15,6 +15,7 @@
 ### [[04 AddFields]]
 ### [[04 AddRow]]
 ### [[04 AdvancedFilter]]
+### [[04 ArrMode]]
 ### [[04 BorderFill]]
 ### [[04 Buffer]]
 ### [[04 Calc]]
