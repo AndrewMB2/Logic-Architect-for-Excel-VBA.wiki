@@ -13,7 +13,7 @@ Parameters
 |Name|Type|Description|
 |---|---|---|
 |SQL|String|SQL SELECT statement to query the database.|
-|CursorType|adCursorType enumeration (optional)|Cursor type - the default is adOpenStatic (but see below). Only Static and keyset cursors are supported, the other types do not set the record count. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cursortype-property-ado).|
+|CursorType|adCursorType enumeration (optional)|Cursor type - the default is adOpenStatic (but see below). Only Static and Keyset cursors are supported, the other types do not set the record count. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cursortype-property-ado).|
 |LockType|adLockType enumeration (optional)|Lock type - the default is adLockOptimistic which is sufficient for most purposes. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/locktype-property-ado).|
 |CacheSize|Variant (optional)|Cache size. Can normally be ignored. For more information see [this Microsoft web page](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/cachesize-property-ado).|
 |Silent|Boolean (optional)|If True, any error message is output in the VBA immediate pane rather than to the user.|
