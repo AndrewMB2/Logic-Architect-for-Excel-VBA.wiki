@@ -1,6 +1,6 @@
 # ExpAdjust method
 
-Moves rows to the top of the exported sheet as necessary for data type recognition. Returns True if successful, otherwise False.
+Moves rows to the top of the most recently created exported sheet as necessary for data type recognition. Returns True if successful, otherwise False.
 
 Applies to
 
