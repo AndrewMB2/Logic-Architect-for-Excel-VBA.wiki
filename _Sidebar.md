@@ -54,6 +54,7 @@
 ### [[04 Execute]]
 ### [[04 Exists]]
 ### [[04 ExtractXML]]
+### [[04 ExpAdjust]]
 ### [[04 ExpOpen]]
 ### [[04 Export]]
 ### [[04 Filter]]
