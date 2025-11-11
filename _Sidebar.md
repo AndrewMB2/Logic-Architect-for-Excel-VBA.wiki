@@ -132,6 +132,7 @@
 ### [[04 SheetName]]
 ### [[04 Sort]]
 ### [[04 Subtotal]]
+### [[04 TableMode]]
 ### [[04 Text]]
 ### [[04 TextFields]]
 ### [[04 ThisObjName]]
