@@ -123,6 +123,7 @@
 ### [[04 RestoreTypes]]
 ### [[04 RsetOpen]]
 ### [[04 RsetClose]]
+### [[04 RsetMode]]
 ### [[04 Rsett]]
 ### [[04 SaveAllXML]]
 ### [[04 SaveBin]]
