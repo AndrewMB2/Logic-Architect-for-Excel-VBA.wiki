@@ -143,4 +143,5 @@
 ### [[04 UpdateFrom]]
 ### [[04 Value]]
 ### [[04 UnPivot]]
+### [[04 UserFunctionMode]]
 ### [[04 WriteBuf]]
