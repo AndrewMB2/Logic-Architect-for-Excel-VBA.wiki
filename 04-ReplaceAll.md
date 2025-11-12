@@ -1,4 +1,4 @@
-# ReplaceAll method.
+# ReplaceAll method
 
 Replaces all occurrences of a value in a given column. Returns True if successful, otherwise False.
 
