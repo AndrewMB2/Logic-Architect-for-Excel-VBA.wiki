@@ -132,6 +132,7 @@
 ### [[04 SaveXML]]
 ### [[04 SetBorders]]
 ### [[04 SheetName]]
+### [[04 ShowIE]]
 ### [[04 Sort]]
 ### [[04 Subtotal]]
 ### [[04 TableMode]]
