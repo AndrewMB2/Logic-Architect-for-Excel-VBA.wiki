@@ -1,4 +1,4 @@
-# RecPos Property
+# RecPos property
 
 Returns or sets the record position when reading or writing data in record mode.
 
