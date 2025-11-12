@@ -16,4 +16,3 @@ Parameters
 
 CreateDatabase creates a new Access database (using ADOX) and connects to it.
 
- 
