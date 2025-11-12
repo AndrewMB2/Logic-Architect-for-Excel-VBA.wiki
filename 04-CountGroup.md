@@ -17,5 +17,5 @@ Parameters
 
 CountGroup counts all adjacent cells in the field/column identifies by Field, starting with the row Row, and returns the number of cells found. It returns 0 if Row is 0 or there is no data.
 
-CountGroup can be used in conjunction with Find to locate a set of identical values in a column.
+CountGroup can be used in conjunction with [Find](04-Find#find-method) to locate a set of identical values in a column.
 
