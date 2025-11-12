@@ -1,4 +1,4 @@
-# RecBookMark Property
+# RecBookMark property
 
 Returns or sets a bookmark on a recordset.
 
