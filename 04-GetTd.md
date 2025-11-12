@@ -1,6 +1,6 @@
 # GetTd method
 
-Return a tabledata object.
+Return a TableData object.
 
 Applies to
 
