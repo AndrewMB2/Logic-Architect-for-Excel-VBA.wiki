@@ -8,10 +8,10 @@ Requires any version of Excel from 2007 onwards.
   - Always import XData and XShared.
   - Import whichever you need of TableData, RsetData and ArrData.
 - Edit the code at the top of XShared:
-  - If you have imported TableData, #Const TableMode should be True, otherwise False.
-  - If you have imported RsetData, #Const RsetMode should be True, otherwise False.
-  - If you have imported ArrData, #Const ArrMode should be True, otherwise False.
-  - If you want to create your own user defined functions, #Const UserFunctionMode should be True, otherwise False.
+  - If you have imported TableData, #Const [TableMode](04-TableMode#tablemode-compile-constant) should be True, otherwise False.
+  - If you have imported RsetData, #Const [RsetMode](04-RsetMode#rsetmode-compile-constant) should be True, otherwise False.
+  - If you have imported ArrData, #Const [ArrMode](04-ArrMode#arrmode-compile-constant) should be True, otherwise False.
+  - If you want to create your own user defined functions, #Const [UserFunctionMode](04-UserFunctionMode#userfunctionmode-compile-constant) should be True, otherwise False.
 - Set a reference to Microsoft Scripting Runtime.
 - If you want to create your own user defined functions, create a new class module called XUserFunctions to contain them.
 - Start using the system.
@@ -23,7 +23,7 @@ Requires any version of Excel from 2007 onwards.
   - Always import XData, XShared and Dictionary.
   - Import whichever you need of TableData and ArrData.
 - Edit the code at the top of XShared:
-  - If you have imported TableData, #Const TableMode should be True, otherwise False.
-  - If you have imported ArrData, #Const ArrMode should be True, otherwise False.
+  - If you have imported TableData, #Const [TableMode](04-TableMode#tablemode-compile-constant) should be True, otherwise False.
+  - If you have imported ArrData, #Const [ArrMode](04-ArrMode#arrmode-compile-constant) should be True, otherwise False.
 - Start using the system.
 
