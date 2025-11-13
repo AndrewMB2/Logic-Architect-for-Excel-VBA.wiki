@@ -17,7 +17,7 @@ Parameters
 
 Sometimes SQL would be a convenient tool for manipulating data in workbooks. However it not recommended to connect directly to the active workbook with ADODB, and attempting to do so produces file locking issues. Also the data may not be in the right format. The Export method provides a solution to this problem, by first exporting the data to an external workbook to which it is possible to connect.
 
-When Exporting from a TableData object, to ensure text fields are correctly interpreted, first use the TextFields method.
+When Exporting from a TableData object, to ensure text fields are correctly interpreted, first use the [TextFields](04-TextFields#textfields-method) method.
 
 Each time Export is run, a new worksheet is created in the same external workbook.
 
