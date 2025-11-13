@@ -19,5 +19,5 @@ Parameters
 
 CreateTable creates a new table in an Access database (using ADOX) from an ArrData or RsetData object (but not a TableData object as data types can not be accurately determined). Text fields are normally limited to 255 characters, but any identified by the LongTextFields parameter are set to memo data type. Primary keys are set up if supplied.
 
-There must already be an open connection to an Access database. Once the table has been created, the data from Xd is copied into the table. If the table already exists, it will be replaced (though the UpdateFrom method will normally be a more efficient way of carrying out updates).
+There must already be an open connection to an Access database. Once the table has been created, the data from Xd is copied into the table. If the table already exists, it will be replaced (though the [UpdateFrom](04-UpdateFrom#updatefrom-method) method will normally be a more efficient way of carrying out updates).
 
