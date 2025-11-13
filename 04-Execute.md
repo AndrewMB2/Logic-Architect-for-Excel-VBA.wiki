@@ -16,5 +16,5 @@ Parameters
 
 Execute is used with SQL statements which do not return a recordset such as DELETE.
 
-If the method fails, the error number is stored in the RsetData object's ErrNumber property.
+If the method fails, the error number is stored in the RsetData object's [ErrNumber](04-ErrNumber#errnumber-property) property.
 
