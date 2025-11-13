@@ -17,5 +17,5 @@ Parameters
 
 Find finds the whole value in cell values in the specified field/column and returns the row number (first row is 1). It returns 0 if not found.
 
-CountGroup can be used in conjunction with Find to locate a set of identical values in a column.
+[CountGroup](04-CountGroup#countgroup-method) can be used in conjunction with Find to locate a set of identical values in a column.
 
