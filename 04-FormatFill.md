@@ -19,7 +19,7 @@ Parameters
 
 FormatFill is used to format or apply validation to a TableData object after setting up the data, and is normally used when creating a report. It can be used to fill from the first row of data (if there is one) or from a separate template range. The recommended usage is to set up a template range in the row above the header row, apply all required formats, give it a name and then hide it.
 
-Formats may include conditional formats. A common problem with conditional formats is that they become fragmented with repeated maintenance. By clearing formats from the TableData object when clearing contents, repopulating it with CopyFrom and then using FormatFill, this problem is avoided. The FormatConditions parameter should only be set when the requirement is to copy conditional formatting only and no other formatting, as conditional formatting is automatically copied when the Formats parameter is set to True.
+Formats may include conditional formats. A common problem with conditional formats is that they become fragmented with repeated maintenance. By clearing formats from the TableData object when clearing contents, repopulating it with [CopyFrom](04-CopyFrom#copyfrom-method) and then using FormatFill, this problem is avoided. The FormatConditions parameter should only be set when the requirement is to copy conditional formatting only and no other formatting, as conditional formatting is automatically copied when the Formats parameter is set to True.
 
 When the TableData object has no data:
 
