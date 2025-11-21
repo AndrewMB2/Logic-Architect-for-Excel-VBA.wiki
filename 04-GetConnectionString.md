@@ -1,6 +1,6 @@
 # GetConnectionString method
 
-Gets a connection string for use with CreateConnection. Returns True if successful, otherwise False.
+Gets a connection string for use with [CreateConnection](04-CreateConnection#createconnection-method) or [GetQueryTable](04-GetQueryTable#getquerytable-method). Returns True if successful, otherwise False.
 
 Applies to
 
@@ -19,7 +19,7 @@ Parameters
 |UserID|String (optional)|For SQL Server this is the User ID parameter in the connection string; for MySQL this is the UID parameter in the connection string; not used for other databases.|
 |Password|String (optional)|For SQL Server this is the Password parameter in the connection string; for MySQL this is the PWD parameter in the connection string; not used for other databases.|
 
-GetConnectionString is only called directly by the user when using the CreateConnection method or the GetQueryTable method on a RsetData object which has not already been connected to a database.
+GetConnectionString is only called directly by the user when using the [CreateConnection](04-CreateConnection#createconnection-method) method or the [GetQueryTable](04-GetQueryTable#getquerytable-method) method on a RsetData object which has not already been connected to a database.
 
 The type of database is specified in the ConnType parameter and can be one of:
 
