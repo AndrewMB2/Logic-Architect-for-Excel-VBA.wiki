@@ -14,5 +14,5 @@ Parameters
 |---|---|---|
 |FileName|Variant|Name/path of the file to be opened.|
 
-Creates an ArrData object from a binary file created using the SaveBin method.
+Creates an ArrData object from a binary file created using the [SaveBin](04-SaveBin#savebin-method) method.
 
