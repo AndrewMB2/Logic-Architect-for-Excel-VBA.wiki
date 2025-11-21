@@ -21,5 +21,5 @@ GetOffset takes data from the field defined by Field2 and transfers it to Field1
 
 If there is no record to supply the data (for example on the first record of Offset is -1) then if Default is supplied, this value is used.
 
-GetOffset will generally be faster than Calc to transfer data between fields.
+GetOffset will generally be faster than [Calc](04-Calc#calc-method) to transfer data between fields.
 
