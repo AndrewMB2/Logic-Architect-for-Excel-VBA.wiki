@@ -8,5 +8,5 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|||||
 
-Always fills at least one row below the header row with number formats, even if there is no data. Use in preference to FormatFill if number formats are the only formats required.
+Always fills at least one row below the header row with number formats, even if there is no data. Use in preference to [FormatFill](04-FormatFill#formatfill-method) if number formats are the only formats required.
 
