@@ -8,5 +8,5 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 ||&check;||||
 
-ThisObjName is used to give a name to an ArrData object when multiple ArrData objects are saved in a single XML file using SaveAllXML.
+ThisObjName is used to give a name to an ArrData object when multiple ArrData objects are saved in a single XML file using [SaveAllXML](04-SaveAllXML#saveallxml-method).
 
