@@ -20,7 +20,7 @@ Parameters
 
 The RsetData object must have first been connected to a database.
 
-Only Only Static and keyset cursors are supported, the other types do not set the record count. If the cursor location is Client, a static cursor is opened. If the cursor location is Server, ADODB cannot open a Static cursor so opens a Keyset cursor instead. For more information see the Microsoft web page referenced above.
+Only Static and keyset cursors are supported, the other types do not set the record count. If the cursor location is Client, a static cursor is opened. If the cursor location is Server, ADODB cannot open a Static cursor so opens a Keyset cursor instead. For more information see the Microsoft web page referenced above.
 
-If the method fails, the error number is stored in the RsetData object's ErrNumber property.
+If the method fails, the error number is stored in the RsetData object's [ErrNumber](04-ErrNumber#errnumber-property) property.
 
