@@ -17,7 +17,8 @@ Parameters
 
 Multiple ArrData objects can be saved in XML format in a single file. The PersistXML format used is that native to ADODB, but is different from the XML format used by Excel XML procedures. FileName can be a file name (including path) or can be a MSXML2.DOMDocument.6.0 object. Do not save more than once to the same destination (if a file and you need to save again, delete the previous file first).
 
-The individual ArrData objects must first be named using their ThisObjName property so they can be extracted individually.
+The individual ArrData objects must first be named using their [ThisObjName](04-ThisObjName#thisobjname-property)
+property so they can be extracted individually.
 
 Only the data is saved.
 
