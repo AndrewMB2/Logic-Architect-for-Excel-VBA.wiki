@@ -8,7 +8,7 @@ Applies to
 |:---:|:---:|:---:|:---:|:---:|
 |&check;|&check;|&check;|&check;||
 
-RecAdd should be used to create a new record before setting values in the record with RecValue. If there has already been any processing on the Xdata object, RecStart should be used before a series of RecAdd  calls.
+RecAdd should be used to create a new record before setting values in the record with [RecValue](04-RecValue#recvalue-property). If there has already been any processing on the Xdata object, RecStart should be used before a series of RecAdd  calls.
 
 For RsetData, if there is an error, any update is cancelled.
 
