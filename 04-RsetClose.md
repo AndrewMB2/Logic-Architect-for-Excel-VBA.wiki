@@ -14,5 +14,5 @@ Parameters
 |---|---|---|
 |CloseConnection|Boolean (optional)|If True, also closes the connection.|
 
-Unlike most methods, this can be run when HasError is True. There is no return value.
+Unlike most methods, this can be run when [HasError](04-HasError#haserror-property) is True. There is no return value.
 
