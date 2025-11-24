@@ -20,7 +20,7 @@ Can be used to return or set the value of a single cell or a range containing se
 
 When setting values, if setting a single cell and the source value is of type VbString, and the first character is = or ' or the value is a number or a date, a ' character is placed in front of the value. This ensures that the result is text and the value returned will be the same as the value set.
 
-Value should be used when returning or setting cells randomly. If all cells need to be returned or set sequentially, RecValue will be more efficient.
+Value should be used when returning or setting cells randomly. If all cells need to be returned or set sequentially, [RecValue](04-RecValue#recvalue-property) will be more efficient.
 
 Value is the default property of Tabledata, so a cell value can be returned by writing
 
