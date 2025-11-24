@@ -20,5 +20,5 @@ Only the data is saved, the current position and indexes are not saved.
 
 This method only supports ASCII data but not the extended character set.
 
-This method will be faster than saving the object in XML format, but the files produced are not readable except by using the OpenBin method.
+This method will be faster than saving the object in XML format, but the files produced are not readable except by using the [OpenBin](04-OpenBin#openbin-method) method.
 
