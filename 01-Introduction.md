@@ -32,9 +32,10 @@ It is written so that:
 
 When programming in VBA, intermediate data can normally be stored in ArrData objects, so arrays are seldom needed. Any complex logic can be put in user defined functions, eliminating the need for loops in most cases. So the program code frequently consists of a simple sequence of calls to the methods/properties of one of the Logic Architect objects.
 
-It is available for Windows and Mac, though:
+The core facilities of TableData and ArrData are available for Windows and Mac, though:
 
-- The database component is not available on a Mac, as ADODB is not supported.
+- The database component (RsetData) is not available on a Mac, as ADODB is not supported.
+- None of the facilities which require RsetData are available on a Mac, including Export and saving to XML files.
 - Regular expressions are not supported on the Mac.
 - The Windows version makes extensive use of the Dictionary object. This is not available on a Mac, and so a Dictionary.cls class module has been provided which can be used instead.
 - Problems have occasionally been encountered as a result of incompatibilities between VBA on the Mac and on Windows. All known problems have been fixed.
