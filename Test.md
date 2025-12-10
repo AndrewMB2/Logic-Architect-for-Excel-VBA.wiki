@@ -1,1 +1,0 @@
-- [![p_win]](#-) [![p_mac]](#-) [![a_xl]](#-) ![GHStars](https://img.shields.io/github/stars/AndrewMB2/Logic-Architect-for-Excel-VBA?style&logo=github&label) [Logic-Architect-for-Excel-VBA](https://github.com/AndrewMB2/Logic-Architect-for-Excel-VBA) - A set of class modules for manipulating tabular data efficiently in Excel VBA which greatly simplifies project development.
